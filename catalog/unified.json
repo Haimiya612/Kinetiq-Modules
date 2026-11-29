@@ -1833,7 +1833,7 @@
       "key": "synthetiq-player-testing:tvapp-live-v1",
       "id": "tvapp-live-v1",
       "name": "SP-VID-081-TVAPP-LIVE",
-      "version": "0.1.0-beta.11",
+      "version": "0.1.0-beta.12",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -1843,9 +1843,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.0",
-      "upstreamSHA256": "9881b840268a79e6a10070db758132dff76f3cf760b84933b217b9317b962c13",
-      "packageURL": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/TVApp-Live-0.1.0-beta.11.zip",
-      "releaseNotes": "0.1.0-beta.11: Adult content filter on both third-party feeds (title, category and tags). When a channel's main feed is off air, its listed alternate feeds are tried (HD first).",
+      "upstreamSHA256": "9c7b906afa1855a7200d9c2d99624e524a2ecc37434eb2879264a8d70f0aaeea",
+      "packageURL": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/TVApp-Live-0.1.0-beta.12.zip",
+      "releaseNotes": "Temporarily hides the unavailable 24/7 SpongeBob channel. Other channels and playback are unchanged.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3405,5 +3405,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "633ffdf03249cd265d2107ec6613fe0685093ce6ca1b0726b22566921bc9307a"
+  "sourceSnapshotSHA256": "62b8877b122889bf1b877d8a5e38fe7a90d1bb6df6e2d40d098269c4799f0b5e"
 }

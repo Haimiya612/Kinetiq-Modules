@@ -949,16 +949,17 @@
       "moduleIdentity": "SP-VID-081-TVAPP-LIVE",
       "moduleIdentityNumber": 81,
       "contentType": "video",
-      "version": "0.1.0-beta.11",
-      "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/TVApp-Live-0.1.0-beta.11.zip",
-      "sha256": "9881b840268a79e6a10070db758132dff76f3cf760b84933b217b9317b962c13",
+      "version": "0.1.0-beta.12",
+      "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/TVApp-Live-0.1.0-beta.12.zip",
+      "sha256": "9c7b906afa1855a7200d9c2d99624e524a2ecc37434eb2879264a8d70f0aaeea",
       "presentation": {
         "category": "Live TV",
         "language": "English",
         "iconUrl": "https://tvapp1.com/favicon-512x512.png"
       },
-      "publishedAtMs": 1795108021597,
+      "publishedAtMs": 1795914817182,
       "changelog": [
+        "Temporarily hides the unavailable 24/7 SpongeBob channel. Other channels and playback are unchanged.",
         "0.1.0-beta.11: Adult content filter on both third-party feeds (title, category and tags). When a channel's main feed is off air, its listed alternate feeds are tried (HD first).",
         "0.1.0-beta.11: V9 runtime: NFL Network, CNN, 24/7 The Simpsons, Tennis Channel, Fox Footy and NHL Network played; Willow and Sky Sports Racing were off air at the provider (every feed 404).",
         "TEST-only cricket update for Player 9.0.91. Willow passed the actual native V9 Live player: sustained playback, pause/resume and fresh Go Live.",
