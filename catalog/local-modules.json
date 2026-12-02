@@ -3,5 +3,28 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Custom Modules",
   "enabled": true,
-  "modules": []
+  "modules": [
+    {
+      "moduleId": "aniworld-connection-probe-v1",
+      "moduleFamilyId": "kinetiq_aniworld_connection_probe_v1",
+      "moduleIdentity": "KT-VID-900050-ANIWORLDPROBE",
+      "moduleIdentityNumber": 900050,
+      "contentType": "video",
+      "version": "0.1.0",
+      "minAppVersion": "1.3.2",
+      "sha256": "f8d5e1b3b21713678c6772376461b904b785aaf1b238ec43a4bd604eda34f794",
+      "presentation": {
+        "category": "Diagnostics",
+        "purpose": "AniWorld-Testing: connection diagnostics only, no playback. Kinetiq iOS 1.3.2+.",
+        "language": "German",
+        "recommended": false
+      },
+      "changelog": [
+        "0.1.0: Public homepage reachability and response-shape diagnostic."
+      ],
+      "name": "AniWorld-Testing",
+      "releaseTrack": "beta",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.1.0.zip"
+    }
+  ]
 }
