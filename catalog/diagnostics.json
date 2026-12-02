@@ -565,8 +565,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:synthetiq-anime-direct",
-          "version": "1.0.3-beta.10",
-          "sha256": "cec282d91015f4920d30cb82cb67a9e957e451c39b8a593a1e7edddb71ad7507",
+          "version": "1.0.3-beta.11",
+          "sha256": "aa3510dcf321d63cf227c7269f07b44b184a21dfa058eec468d4abd58f33f84f",
           "identityMatches": true
         },
         {
@@ -582,15 +582,15 @@
       "selected": "synthetiq-player-testing:synthetiq-anime-v1",
       "alternatives": [
         {
-          "key": "synthetiq-player-testing:synthetiq-anime-v1",
+          "key": "synthetiq-player:synthetiq-anime-v1",
           "version": "1.0.5-beta.9",
-          "sha256": "413ca29d5755d5b309f1f5beff00d3ddae5c93469a792590786d69650957c613",
+          "sha256": "05c11603e02742df5fab5e4d3c3133c494c651a3c0866ba369f030dc8275d60b",
           "identityMatches": true
         },
         {
-          "key": "synthetiq-player:synthetiq-anime-v1",
-          "version": "1.0.5-beta.8",
-          "sha256": "22d2bf456bb65321d2fd283d162ceaed958f72ecbdbef9a6a35469c9d62621b4",
+          "key": "synthetiq-player-testing:synthetiq-anime-v1",
+          "version": "1.0.5-beta.9",
+          "sha256": "413ca29d5755d5b309f1f5beff00d3ddae5c93469a792590786d69650957c613",
           "identityMatches": true
         }
       ]
@@ -765,6 +765,11 @@
       "reason": "Highest eligible version in latest channel"
     },
     {
+      "moduleId": "aniworld-connection-probe-v1",
+      "selected": "kinetiq:aniworld-connection-probe-v1",
+      "reason": "Highest eligible version in latest channel"
+    },
+    {
       "moduleId": "aniworld-v1",
       "selected": "synthetiq-player:aniworld-v1",
       "reason": "Highest eligible version in latest channel"
@@ -936,10 +941,10 @@
       ]
     },
     {
-      "moduleId": "synthetiq-anime-direct",
+      "moduleId": "synthetiq-anime-v1",
       "entries": [
-        "synthetiq-player-testing:synthetiq-anime-direct",
-        "synthetiq-player:synthetiq-anime-direct"
+        "synthetiq-player-testing:synthetiq-anime-v1",
+        "synthetiq-player:synthetiq-anime-v1"
       ]
     }
   ],

@@ -3,15 +3,15 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 159,
-  "nativeZipCandidates": 42,
+  "entryCount": 160,
+  "nativeZipCandidates": 43,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
     {
       "key": "kinetiq",
       "repository": "Haimiya612/Kinetiq-Modules",
       "format": "kinetiq-video-zip",
-      "entries": 0,
+      "entries": 1,
       "stale": false
     },
     {
@@ -66,10 +66,31 @@
   ],
   "entries": [
     {
+      "key": "kinetiq:aniworld-connection-probe-v1",
+      "id": "aniworld-connection-probe-v1",
+      "name": "AniWorld-Testing",
+      "version": "0.1.0",
+      "contentType": "video",
+      "status": "unspecified",
+      "releaseTrack": "beta",
+      "format": "kinetiq-video-zip",
+      "upstream": "Haimiya612/Kinetiq-Modules",
+      "upstreamIndex": "catalog/local-modules.json",
+      "manifestURL": null,
+      "standaloneURL": null,
+      "upstreamMinAppVersion": "1.3.2",
+      "upstreamSHA256": "f8d5e1b3b21713678c6772376461b904b785aaf1b238ec43a4bd604eda34f794",
+      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.1.0.zip",
+      "releaseNotes": "0.1.0: Public homepage reachability and response-shape diagnostic.",
+      "installability": "candidate-zip",
+      "selectedForKinetiq": true,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
       "key": "synthetiq-player:synthetiq-anime-v1",
       "id": "synthetiq-anime-v1",
       "name": "SP-VID-074-SYNTHETIQ-ANIME",
-      "version": "1.0.5-beta.8",
+      "version": "1.0.5-beta.9",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -79,9 +100,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "22d2bf456bb65321d2fd283d162ceaed958f72ecbdbef9a6a35469c9d62621b4",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.8/Synthetiq-Anime-1.0.5-beta.8.zip",
-      "releaseNotes": "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending.",
+      "upstreamSHA256": "05c11603e02742df5fab5e4d3c3133c494c651a3c0866ba369f030dc8275d60b",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.9/Synthetiq-Anime-1.0.5-beta.9.zip",
+      "releaseNotes": "1.0.5-beta.9: Adds AniGo import metadata (an anigo block in module.json). Playback now changes for Synthetiq Player too: a validated AniKage backup route is used as soon as it is ready instead of waiting out a stalled Vidhawk request (up to about 6 s), a Vidhawk route that answers first still wins, and an episode with no source fails fast instead of waiting out the fallback. Search, catalogue and subtitles are unchanged. Owner-requested live-test release with limited testing.",
       "installability": "candidate-zip",
       "selectedForKinetiq": false,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -90,7 +111,7 @@
       "key": "synthetiq-player:synthetiq-anime-direct",
       "id": "synthetiq-anime-direct",
       "name": "SP-VID-077-ANIME-DIRECT",
-      "version": "1.0.3-beta.10",
+      "version": "1.0.3-beta.11",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -100,9 +121,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "cec282d91015f4920d30cb82cb67a9e957e451c39b8a593a1e7edddb71ad7507",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.10/Synthetiq-Flux-1.0.3-beta.10.zip",
-      "releaseNotes": "1.0.3-beta.10: Prefers a validated Koto route and improves video-variant selection while preserving external HLS renditions. Owner-requested live-test release with limited testing; Wave fallback, captions and device acceptance remain unverified.",
+      "upstreamSHA256": "aa3510dcf321d63cf227c7269f07b44b184a21dfa058eec468d4abd58f33f84f",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.11/Synthetiq-Flux-1.0.3-beta.11.zip",
+      "releaseNotes": "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3405,5 +3426,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "62b8877b122889bf1b877d8a5e38fe7a90d1bb6df6e2d40d098269c4799f0b5e"
+  "sourceSnapshotSHA256": "866e30a8990bd7db6e6398c70e6fd2dcc52f5b7c9edd95b823d2df98b4977b91"
 }
