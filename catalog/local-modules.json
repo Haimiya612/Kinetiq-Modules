@@ -10,21 +10,19 @@
       "moduleIdentity": "KT-VID-900050-ANIWORLDPROBE",
       "moduleIdentityNumber": 900050,
       "contentType": "video",
-      "version": "0.1.0",
-      "minAppVersion": "1.3.2",
-      "sha256": "f8d5e1b3b21713678c6772376461b904b785aaf1b238ec43a4bd604eda34f794",
+      "version": "0.2.0",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.2.0.zip",
+      "sha256": "7d71b6c72b41209972b66bcf8dc20e4f09c8d383a4b98bb71dd9f862d729dfb2",
       "presentation": {
         "category": "Diagnostics",
-        "purpose": "AniWorld-Testing: connection diagnostics only, no playback. Kinetiq iOS 1.3.2+.",
+        "purpose": "AniWorld V2 public-page diagnostics only, no playback. Kinetiq iOS 1.3.2+.",
         "language": "German",
         "recommended": false
       },
       "changelog": [
+        "0.2.0: Separate Home, catalogue and search-page structure diagnostics; bounded requests and early stop on blocked or failed responses.",
         "0.1.0: Public homepage reachability and response-shape diagnostic."
-      ],
-      "name": "AniWorld-Testing",
-      "releaseTrack": "beta",
-      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.1.0.zip"
+      ]
     }
   ]
 }
