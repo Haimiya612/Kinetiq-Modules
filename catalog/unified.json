@@ -69,7 +69,7 @@
       "key": "kinetiq:aniworld-connection-probe-v1",
       "id": "aniworld-connection-probe-v1",
       "name": "KT-VID-900050-ANIWORLDPROBE",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -79,9 +79,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "7d71b6c72b41209972b66bcf8dc20e4f09c8d383a4b98bb71dd9f862d729dfb2",
-      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.2.0.zip",
-      "releaseNotes": "0.2.0: Separate Home, catalogue and search-page structure diagnostics; bounded requests and early stop on blocked or failed responses.",
+      "upstreamSHA256": "5499d681f19ed3e6ecc3468d0c94ab04c1c82d447a7503e5c91bdf75087de92f",
+      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.3.0.zip",
+      "releaseNotes": "0.3.0: Aggregate HTML/metadata structure profiling, form method counts, bounded JSON-LD validation and runtime capability diagnostics. Read-only; no playback.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3426,5 +3426,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "6ba59bb6a8a6acd4390c847ed3ec30149d93aa866feb542accbb64d0d361bba4"
+  "sourceSnapshotSHA256": "2670b159b2b28e58ff66f9f380ce981a79da54b2415c8f4109ae6953c47c1def"
 }
