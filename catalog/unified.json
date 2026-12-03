@@ -69,7 +69,7 @@
       "key": "kinetiq:aniworld-connection-probe-v1",
       "id": "aniworld-connection-probe-v1",
       "name": "KT-VID-900050-ANIWORLDPROBE",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -79,9 +79,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "7751a11d844061d52345c5650d3bb86af32bee812228e52e1993622437be4a39",
-      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.6.0.zip",
-      "releaseNotes": "0.6.0: V2 catalogue aliases, bounded selected-title artwork recovery, full public synopsis, explicitly labelled season and episode metadata, cached title details, non-playable episode IDs. No watch routes, stream resolution or verification bypass.",
+      "upstreamSHA256": "67c2cbb2fb0efe3a5b26b544434bc816f01741528fbc62007b1078499e17f5ed",
+      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.7.0.zip",
+      "releaseNotes": "0.7.0: Nonblocking catalogue pagination, 10-minute catalogue and 30-minute artwork-reference caches, observed portrait srcset selection, one optional unique-search artwork lookup, safe first-season episode number compatibility for supplemental thumbnails, dedicated episode still detection when supplied. Stable IDs retained. Metadata only; no playback.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3426,5 +3426,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "0534a1f9462692e0bb705ccb8af6800d99f43245a4f4215ef7ff891fff078367"
+  "sourceSnapshotSHA256": "ca138321474e4ba448b30dfb8220091ddf028ff987656c7ded4bb228a0df11d0"
 }
