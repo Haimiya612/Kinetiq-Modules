@@ -69,7 +69,7 @@
       "key": "kinetiq:aniworld-connection-probe-v1",
       "id": "aniworld-connection-probe-v1",
       "name": "KT-VID-900050-ANIWORLDPROBE",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -79,9 +79,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "512d11f16bfef691a0dcf26bcb5ac9ab2c05e58a584fe61c38d411d376d302b6",
-      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.5.0.zip",
-      "releaseNotes": "0.5.0: Read-only V2 catalogue and Home cards, local title search with alias matching, pagination, metadata details, artwork references, bounded caching, explicit access-denial and rate-limit handling. No episode or video access.",
+      "upstreamSHA256": "7751a11d844061d52345c5650d3bb86af32bee812228e52e1993622437be4a39",
+      "packageURL": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.6.0.zip",
+      "releaseNotes": "0.6.0: V2 catalogue aliases, bounded selected-title artwork recovery, full public synopsis, explicitly labelled season and episode metadata, cached title details, non-playable episode IDs. No watch routes, stream resolution or verification bypass.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3426,5 +3426,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "2c6b6630f2194fd70a3eb40bf5804d2d69575520a8ecbbf16b2d456d61b1d775"
+  "sourceSnapshotSHA256": "0534a1f9462692e0bb705ccb8af6800d99f43245a4f4215ef7ff891fff078367"
 }
