@@ -132,7 +132,7 @@
       "key": "synthetiq-player:anipm-v1",
       "id": "anipm-v1",
       "name": "SP-VID-084-ANIPM",
-      "version": "0.1.0-beta.9",
+      "version": "0.1.0-beta.10",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -142,9 +142,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "502da3b8153b600882bd8156778c1048468e591f0de80d06b97ca036a7714c64",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anipm-v1-v0.1.0-beta.9/AniPM-0.1.0-beta.9.zip",
-      "releaseNotes": "0.1.0-beta.9: Adds an alternative Koto playback route when the primary source fails, with exact-title, episode and advertised-audio checks. Owner-requested live-test release; the primary provider denial is not fixed, and caption/audio/device acceptance remains unverified.",
+      "upstreamSHA256": "757e4f5e5afcb23cdf1ad30717d92471f249ae552db8c2c095a3b455c231f66e",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anipm-v1-v0.1.0-beta.10/AniPM-0.1.0-beta.10.zip",
+      "releaseNotes": "0.1.0-beta.10: Hides explicit adult (hentai) titles from Home, Browse and Search, using a built-in list of titles AniList marks as adult (matched by AniList/MAL ID and exact title). Regular shows, including ecchi and mature series, are not affected. Details, episodes, streams and subtitles are unchanged from beta.9. Owner-approved release.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -2988,19 +2988,19 @@
       "key": "aroki:anikoto",
       "id": "anikoto",
       "name": "AniKoto",
-      "version": "0.3.13",
+      "version": "0.4.0",
       "contentType": "video",
       "status": "active",
       "releaseTrack": "beta",
       "format": "aroki-signed-json",
       "upstream": "kas021/AROKI-Connectors",
       "upstreamIndex": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/main/index.json",
-      "manifestURL": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/main/connectors/anikoto/releases/4291e995260d78531c4f2546242cfd4fa74e6a2abdd92ae11e013be4d1e26279/connector.json",
+      "manifestURL": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/main/connectors/anikoto/releases/8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7/connector.json",
       "standaloneURL": null,
-      "upstreamMinAppVersion": "2.1.36",
-      "upstreamSHA256": "4291e995260d78531c4f2546242cfd4fa74e6a2abdd92ae11e013be4d1e26279",
+      "upstreamMinAppVersion": "2.2.0",
+      "upstreamSHA256": "8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7",
       "packageURL": null,
-      "releaseNotes": "0.3.13: follows the source's move to anikototv.bz. Adds the new address to the allowed hosts and accepts saved title links from either address. Routes, title matching and audio handling are unchanged from 0.3.12. Measured on 14 Nov 2026 at 36 of 47 available titles (middle episode); spoken language and device playback were not verified.",
+      "releaseNotes": "0.4.0 needs Aroki 2.2.0 or newer. More titles find their stream: the title is matched by the AniList number AniKoto publishes, then by name, year and format with safer handling of season numbers, series prefixes and year suffixes, then by exact name and year. A wrong season is never accepted. A name match never overrides a different AniList number. AniKoto's other two addresses are used automatically if the main one cannot be reached, and saved titles keep working. Search, episodes and Sub/Dub handling are unchanged. No new hosts.",
       "installability": "metadata-only",
       "selectedForKinetiq": false,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3426,5 +3426,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "ca138321474e4ba448b30dfb8220091ddf028ff987656c7ded4bb228a0df11d0"
+  "sourceSnapshotSHA256": "1c1247275d5c8d1bb55a86f078f107d2662052b108f9fd4e6bfdac30a57f98cb"
 }
