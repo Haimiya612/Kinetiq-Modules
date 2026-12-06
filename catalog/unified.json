@@ -111,7 +111,7 @@
       "key": "synthetiq-player:synthetiq-anime-direct",
       "id": "synthetiq-anime-direct",
       "name": "SP-VID-077-ANIME-DIRECT",
-      "version": "1.0.3-beta.11",
+      "version": "1.0.3-beta.12",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -121,9 +121,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "aa3510dcf321d63cf227c7269f07b44b184a21dfa058eec468d4abd58f33f84f",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.11/Synthetiq-Flux-1.0.3-beta.11.zip",
-      "releaseNotes": "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing.",
+      "upstreamSHA256": "0558216eb5346535c759c63fa3bb5b084d9304e9a1a18bda86b30a276f86ef8d",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.12/Synthetiq-Flux-1.0.3-beta.12.zip",
+      "releaseNotes": "1.0.3-beta.12: Fixes missing English subtitles on Sub episodes served by the AniKage backup route. The backup names its caption files by a bare proxy token rather than a URL, and Flux dropped them, so AniGo refused those Sub clips; Flux now reads them as og.bakayaro.live caption URLs, the same rule Synthetiq Anime uses. Nothing else changes: Dub, the direct route, search and catalogue behave exactly as in beta.11. Owner-requested live-test release with limited testing.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3447,5 +3447,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "f17dec288fe9e1bb9ee6ed7a613976d7770b10c884b3f97f7d64315304b0ede0"
+  "sourceSnapshotSHA256": "f23db343313ec088b3b87dd652703ac051727e506289ab67625d7822639d830e"
 }

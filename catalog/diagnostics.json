@@ -565,8 +565,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:synthetiq-anime-direct",
-          "version": "1.0.3-beta.11",
-          "sha256": "aa3510dcf321d63cf227c7269f07b44b184a21dfa058eec468d4abd58f33f84f",
+          "version": "1.0.3-beta.12",
+          "sha256": "0558216eb5346535c759c63fa3bb5b084d9304e9a1a18bda86b30a276f86ef8d",
           "identityMatches": true
         },
         {
