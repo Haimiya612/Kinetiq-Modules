@@ -89,7 +89,7 @@
     {
       "key": "synthetiq-player:synthetiq-anime-v1",
       "id": "synthetiq-anime-v1",
-      "name": "SP-VID-074-SYNTHETIQ-ANIME",
+      "name": "Synthetiq Anime",
       "version": "1.0.5-beta.10",
       "contentType": "video",
       "status": "unspecified",
@@ -110,8 +110,8 @@
     {
       "key": "synthetiq-player:synthetiq-anime-direct",
       "id": "synthetiq-anime-direct",
-      "name": "SP-VID-077-ANIME-DIRECT",
-      "version": "1.0.3-beta.13",
+      "name": "Synthetiq Flux",
+      "version": "1.0.3-beta.14",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -121,9 +121,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "76a7ad28e9b1791ce0d3b7285c8f6464f70f2b9689bc8c21174fc0f225ecd94e",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.13/Synthetiq-Flux-1.0.3-beta.13.zip",
-      "releaseNotes": "1.0.3-beta.13: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri, whose alternative title is \"Demon Slayer\") first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
+      "upstreamSHA256": "619fe46e235fb413d357a6b443cd371df40196cfc9d76036aa683967efddc90a",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.14/Synthetiq-Flux-1.0.3-beta.14.zip",
+      "releaseNotes": "1.0.3-beta.14: Fixes a Sub caption track going missing when a source lists a signs-only track before the full dialogue one. Flux treated \"English - Signs & Songs\" and \"English\" as the same track and kept only the first; each track is now kept under its own caption file with its full source label, so AniGo can choose between them. Nothing else changes: search ranking, playback, Dub and the catalogue behave exactly as in beta.13. Limited testing.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -131,7 +131,7 @@
     {
       "key": "synthetiq-player:anipm-v1",
       "id": "anipm-v1",
-      "name": "SP-VID-084-ANIPM",
+      "name": "AniPM",
       "version": "0.1.0-beta.10",
       "contentType": "video",
       "status": "unspecified",
@@ -152,7 +152,7 @@
     {
       "key": "synthetiq-player:anikoto-v4",
       "id": "anikoto-v4",
-      "name": "SP-VID-036-ANIKOTO",
+      "name": "Anikoto",
       "version": "5.0.6-beta.3",
       "contentType": "video",
       "status": "unspecified",
@@ -173,7 +173,7 @@
     {
       "key": "synthetiq-player:anikage-v1",
       "id": "anikage-v1",
-      "name": "SP-VID-063-ANIKAGE",
+      "name": "Anikage",
       "version": "1.1.3",
       "contentType": "video",
       "status": "unspecified",
@@ -194,7 +194,7 @@
     {
       "key": "synthetiq-player:yflix-v1",
       "id": "yflix-v1",
-      "name": "SP-VID-072-YFLIX",
+      "name": "yFlix",
       "version": "1.1.3-beta.2",
       "contentType": "video",
       "status": "unspecified",
@@ -215,7 +215,7 @@
     {
       "key": "synthetiq-player:dramacool-v1",
       "id": "dramacool-v1",
-      "name": "SP-VID-066-DRAMACOOL",
+      "name": "DramaCool",
       "version": "1.0.4",
       "contentType": "video",
       "status": "unspecified",
@@ -236,7 +236,7 @@
     {
       "key": "synthetiq-player:drama-direct-v1",
       "id": "drama-direct-v1",
-      "name": "SP-VID-078-DRAMA-DIRECT",
+      "name": "Drama Direct (Private Prototype)",
       "version": "0.1.0-beta.9",
       "contentType": "video",
       "status": "unspecified",
@@ -257,7 +257,7 @@
     {
       "key": "synthetiq-player:onepace-v3",
       "id": "onepace-v3",
-      "name": "SP-VID-033-ONEPACE",
+      "name": "One Pace",
       "version": "3.0.7",
       "contentType": "video",
       "status": "unspecified",
@@ -278,7 +278,7 @@
     {
       "key": "synthetiq-player:animeheaven-v2-1",
       "id": "animeheaven-v2-1",
-      "name": "SP-VID-003-ANIMEHEAVEN",
+      "name": "AnimeHeaven",
       "version": "4.1.1-beta.1",
       "contentType": "video",
       "status": "unspecified",
@@ -299,7 +299,7 @@
     {
       "key": "synthetiq-player:xstream-v1",
       "id": "xstream-v1",
-      "name": "SP-VID-048-XSTREAM",
+      "name": "X-Stream",
       "version": "1.3.5-beta.2",
       "contentType": "video",
       "status": "unspecified",
@@ -320,7 +320,7 @@
     {
       "key": "synthetiq-player:miruro-v3",
       "id": "miruro-v3",
-      "name": "SP-VID-010-MIRURO",
+      "name": "Miruro",
       "version": "4.1.3-beta.7",
       "contentType": "video",
       "status": "unspecified",
@@ -341,7 +341,7 @@
     {
       "key": "synthetiq-player:anime-sama-v1",
       "id": "anime-sama-v1",
-      "name": "SP-VID-047-ANIME-SAMA",
+      "name": "Anime-Sama",
       "version": "1.1.2",
       "contentType": "video",
       "status": "unspecified",
@@ -362,7 +362,7 @@
     {
       "key": "synthetiq-player:an1me-v1",
       "id": "an1me-v1",
-      "name": "SP-VID-053-AN1ME",
+      "name": "An1me (Greek)",
       "version": "1.1.1",
       "contentType": "video",
       "status": "unspecified",
@@ -383,7 +383,7 @@
     {
       "key": "synthetiq-player:animeav1-v1",
       "id": "animeav1-v1",
-      "name": "SP-VID-060-ANIMEAV1",
+      "name": "AnimeAV1",
       "version": "1.3.0-beta.9",
       "contentType": "video",
       "status": "unspecified",
@@ -404,7 +404,7 @@
     {
       "key": "synthetiq-player:kartoons-v1",
       "id": "kartoons-v1",
-      "name": "SP-VID-057-KARTOONS",
+      "name": "Kartoons",
       "version": "1.1.6",
       "contentType": "video",
       "status": "unspecified",
@@ -425,7 +425,7 @@
     {
       "key": "synthetiq-player:dramafun-v3",
       "id": "dramafun-v3",
-      "name": "SP-VID-035-DRAMAFUN",
+      "name": "DramaFun",
       "version": "4.0.1",
       "contentType": "video",
       "status": "unspecified",
@@ -446,7 +446,7 @@
     {
       "key": "synthetiq-player:toontales-v1",
       "id": "toontales-v1",
-      "name": "SP-VID-026-TOONTALES",
+      "name": "ToonTales",
       "version": "3.0.1",
       "contentType": "video",
       "status": "unspecified",
@@ -467,7 +467,7 @@
     {
       "key": "synthetiq-player:aniworld-v1",
       "id": "aniworld-v1",
-      "name": "SP-VID-050-ANIWORLD",
+      "name": "Aniworld",
       "version": "1.3.3",
       "contentType": "video",
       "status": "unspecified",
@@ -488,7 +488,7 @@
     {
       "key": "synthetiq-player:megakino-v1",
       "id": "megakino-v1",
-      "name": "SP-VID-062-MEGAKINO",
+      "name": "MegaKino (Deutsch)",
       "version": "1.1.6-beta.3",
       "contentType": "video",
       "status": "unspecified",
@@ -509,7 +509,7 @@
     {
       "key": "synthetiq-player:weebcentral-v2",
       "id": "weebcentral-v2",
-      "name": "SP-IMG-1004-WEEBCENTRAL",
+      "name": "WeebCentral",
       "version": "4.1.13",
       "contentType": "image",
       "status": "unspecified",
@@ -530,7 +530,7 @@
     {
       "key": "synthetiq-player:synthetiq-manga-v1",
       "id": "synthetiq-manga-v1",
-      "name": "SP-IMG-1050-SYNTHETIQ-MANGA",
+      "name": "Synthetiq Manga (Fastest)",
       "version": "1.0.3",
       "contentType": "image",
       "status": "unspecified",
@@ -551,7 +551,7 @@
     {
       "key": "synthetiq-player:atsu-v3",
       "id": "atsu-v3",
-      "name": "SP-IMG-1031-ATSU",
+      "name": "Atsu",
       "version": "4.0.5",
       "contentType": "image",
       "status": "unspecified",
@@ -572,7 +572,7 @@
     {
       "key": "synthetiq-player:synthetiq-music-hub-v1",
       "id": "synthetiq-music-hub-v1",
-      "name": "SP-MUS-3005-MUSIC-HUB",
+      "name": "Synthetiq Music Hub",
       "version": "1.1.0",
       "contentType": "music",
       "status": "unspecified",
@@ -593,7 +593,7 @@
     {
       "key": "synthetiq-player:animeunity-v1",
       "id": "animeunity-v1",
-      "name": "SP-VID-061-ANIMEUNITY",
+      "name": "AnimeUnity",
       "version": "1.1.0-beta.3",
       "contentType": "video",
       "status": "unspecified",
@@ -614,7 +614,7 @@
     {
       "key": "synthetiq-player:kickassanime-v3",
       "id": "kickassanime-v3",
-      "name": "SP-VID-038-KICKASSANIME",
+      "name": "KickAssAnime",
       "version": "4.2.0",
       "contentType": "video",
       "status": "unspecified",
@@ -635,7 +635,7 @@
     {
       "key": "synthetiq-player:shahiid-v1",
       "id": "shahiid-v1",
-      "name": "SP-VID-055-SHAHIID",
+      "name": "Shahiid Anime",
       "version": "2.1.3-beta.4",
       "contentType": "video",
       "status": "unspecified",
@@ -656,7 +656,7 @@
     {
       "key": "synthetiq-player:mugiwara-v1",
       "id": "mugiwara-v1",
-      "name": "SP-VID-071-MUGIWARA",
+      "name": "Mugiwara Streaming",
       "version": "1.1.0-beta.5",
       "contentType": "video",
       "status": "unspecified",
@@ -677,7 +677,7 @@
     {
       "key": "synthetiq-player:justanime-v1",
       "id": "justanime-v1",
-      "name": "SP-VID-064-JUSTANIME",
+      "name": "JustAnime",
       "version": "1.0.2",
       "contentType": "video",
       "status": "unspecified",
@@ -698,7 +698,7 @@
     {
       "key": "synthetiq-player:streamingunity-v1",
       "id": "streamingunity-v1",
-      "name": "SP-VID-065-STREAMINGUNITY",
+      "name": "StreamingUnity",
       "version": "1.0.5-beta.3",
       "contentType": "video",
       "status": "unspecified",
@@ -719,7 +719,7 @@
     {
       "key": "synthetiq-player:mangakatana-v1",
       "id": "mangakatana-v1",
-      "name": "SP-IMG-1052-MANGAKATANA",
+      "name": "MangaKatana",
       "version": "1.0.2",
       "contentType": "image",
       "status": "unspecified",
@@ -740,7 +740,7 @@
     {
       "key": "synthetiq-player:mgread-v1",
       "id": "mgread-v1",
-      "name": "SP-IMG-1051-MGREAD-LIKEMANGA",
+      "name": "MGRead (LikeManga)",
       "version": "1.0.1",
       "contentType": "image",
       "status": "unspecified",
@@ -761,7 +761,7 @@
     {
       "key": "synthetiq-player:colorizedmanga-v1",
       "id": "colorizedmanga-v1",
-      "name": "SP-IMG-1059-COLORIZEDMANGA",
+      "name": "ColorizedManga (Aliclat)",
       "version": "1.0.0-beta.1",
       "contentType": "image",
       "status": "unspecified",
@@ -782,7 +782,7 @@
     {
       "key": "synthetiq-player:alpha-movies",
       "id": "alpha-movies",
-      "name": "SP-VID-079-ALPHA-MOVIES",
+      "name": "Alpha (Beta)",
       "version": "0.2.0-beta.5",
       "contentType": "video",
       "status": "unspecified",
@@ -803,7 +803,7 @@
     {
       "key": "synthetiq-player:moviedb-wiki-v1",
       "id": "moviedb-wiki-v1",
-      "name": "SP-VID-083-MOVIEDB",
+      "name": "MovieDB",
       "version": "0.1.0-beta.27",
       "contentType": "video",
       "status": "unspecified",
@@ -824,7 +824,7 @@
     {
       "key": "synthetiq-player:cimacub-v1",
       "id": "cimacub-v1",
-      "name": "SP-VID-287-CIMACLUB",
+      "name": "CimaClub",
       "version": "1.2.0",
       "contentType": "video",
       "status": "unspecified",
@@ -845,7 +845,7 @@
     {
       "key": "synthetiq-player:anime4up-site-v1",
       "id": "anime4up-site-v1",
-      "name": "SP-VID-101-ANIME4UP",
+      "name": "Anime4up",
       "version": "1.0.0-beta.10",
       "contentType": "video",
       "status": "unspecified",
@@ -866,7 +866,7 @@
     {
       "key": "synthetiq-player:movy-v1",
       "id": "movy-v1",
-      "name": "SP-VID-076-MOVY",
+      "name": "Movy",
       "version": "0.1.0-beta.5",
       "contentType": "video",
       "status": "unspecified",
@@ -887,7 +887,7 @@
     {
       "key": "synthetiq-player:franime-v1",
       "id": "franime-v1",
-      "name": "SP-VID-054-FRANIME",
+      "name": "FRAnime",
       "version": "1.1.0-beta.1",
       "contentType": "video",
       "status": "unspecified",
@@ -908,7 +908,7 @@
     {
       "key": "synthetiq-player:documentaryarea-v1",
       "id": "documentaryarea-v1",
-      "name": "SP-VID-288-DOCUMENTARYAREA",
+      "name": "Documentary Area",
       "version": "1.0.0-beta.2",
       "contentType": "video",
       "status": "unspecified",
@@ -929,7 +929,7 @@
     {
       "key": "synthetiq-player:animeworld-v1",
       "id": "animeworld-v1",
-      "name": "SP-VID-289-ANIMEWORLD",
+      "name": "AnimeWorld",
       "version": "1.0.0-beta.1",
       "contentType": "video",
       "status": "unspecified",
@@ -950,7 +950,7 @@
     {
       "key": "synthetiq-player:dw-live-v1",
       "id": "dw-live-v1",
-      "name": "SP-VID-110-DW-LIVE",
+      "name": "DW Live",
       "version": "0.1.0-beta.4",
       "contentType": "video",
       "status": "unspecified",
@@ -971,7 +971,7 @@
     {
       "key": "synthetiq-player:public-sports-live-v1",
       "id": "public-sports-live-v1",
-      "name": "SP-VID-111-PUBLIC-SPORTS-LIVE",
+      "name": "Public Sports Live",
       "version": "0.1.0-beta.5",
       "contentType": "video",
       "status": "unspecified",
@@ -992,7 +992,7 @@
     {
       "key": "synthetiq-player:public-tv-live-v1",
       "id": "public-tv-live-v1",
-      "name": "SP-VID-113-PUBLIC-TV-LIVE",
+      "name": "Public TV Live",
       "version": "0.1.0-beta.5",
       "contentType": "video",
       "status": "unspecified",
@@ -1013,7 +1013,7 @@
     {
       "key": "synthetiq-player:serienstream-v1",
       "id": "serienstream-v1",
-      "name": "SP-VID-086-SERIENSTREAM",
+      "name": "SerienStream",
       "version": "0.2.0-beta.1",
       "contentType": "video",
       "status": "unspecified",
@@ -3447,5 +3447,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "25f850ae113746f6ab972363c3a7127fe95f35d450022052e8e90a11ec215a0d"
+  "sourceSnapshotSHA256": "cb6ad6a46dd52c2157a440a12e77047b02f4817c86bcc7cff0c077cd8c3d343d"
 }
