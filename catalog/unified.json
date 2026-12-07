@@ -3,8 +3,8 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 161,
-  "nativeZipCandidates": 44,
+  "entryCount": 162,
+  "nativeZipCandidates": 45,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
     {
@@ -25,7 +25,7 @@
       "key": "synthetiq-player-testing",
       "repository": "kas021/Module-Testing-PL",
       "format": "synthetiq-player-testing-zip",
-      "entries": 45,
+      "entries": 46,
       "stale": false
     },
     {
@@ -1014,7 +1014,7 @@
       "key": "synthetiq-player:serienstream-v1",
       "id": "serienstream-v1",
       "name": "SerienStream",
-      "version": "0.2.0-beta.1",
+      "version": "0.2.0-beta.2",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -1024,9 +1024,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "e1060423f578d360e2eb0d9dfa132e6afda3e8f74be5290ab6e55477cbf6a98b",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-serienstream-v1-v0.2.0-beta.1/SerienStream-0.2.0-beta.1.zip",
-      "releaseNotes": "0.2.0-beta.1: First release. German/English series catalogue with search, details, full episode lists and per-episode language choice. Playback solves the site's ALTCHA proof-of-work inside the module and returns the hoster HLS master, so no server or user interaction is needed. Series and episode pages are fully browsable when playback fails.",
+      "upstreamSHA256": "6edc9cf5302e38d093e693a5f7b5f72e78f5d63fb89242008d30d352a0b6bfa2",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-serienstream-v1-v0.2.0-beta.2/SerienStream-0.2.0-beta.2.zip",
+      "releaseNotes": "0.2.0-beta.2: Fixes installation failing on all app versions (request limits were above what the app allows).",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -1974,6 +1974,27 @@
       "releaseNotes": "Exact MAIN 1.0.0-beta.1 bytes. Owner accepted 11/16 end-to-end attempts for this digest only; not a broader reliability or language certification.",
       "installability": "candidate-zip",
       "selectedForKinetiq": false,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
+      "key": "synthetiq-player-testing:world-tv-live-v1",
+      "id": "world-tv-live-v1",
+      "name": "SP-VID-116-WORLD-TV-LIVE",
+      "version": "0.1.0-beta.2",
+      "contentType": "video",
+      "status": "unspecified",
+      "releaseTrack": null,
+      "format": "synthetiq-player-testing-zip",
+      "upstream": "kas021/Module-Testing-PL",
+      "upstreamIndex": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/repository.json",
+      "manifestURL": null,
+      "standaloneURL": null,
+      "upstreamMinAppVersion": "9.0.0",
+      "upstreamSHA256": "d0a4dddb5ab01a11ece701a9cabc52bf97495ed5f2c60de3294327cb0ac75dfc",
+      "packageURL": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/World-TV-Live-0.1.0-beta.2.zip",
+      "releaseNotes": "0.1.0-beta.2: Channel logos added. Every channel re-tested twice; dead, low-quality and filler channels removed.",
+      "installability": "candidate-zip",
+      "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
     },
     {
@@ -3447,5 +3468,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "cb6ad6a46dd52c2157a440a12e77047b02f4817c86bcc7cff0c077cd8c3d343d"
+  "sourceSnapshotSHA256": "73be8072f0de906ff1a5dda1f5ff0270167a0d633bb288662fe6ee6c9fbc4a59"
 }

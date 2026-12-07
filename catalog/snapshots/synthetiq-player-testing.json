@@ -3,13 +3,13 @@
   "repositoryId": "module-testing-pl",
   "name": "Module Testing PL",
   "enabled": true,
-  "publishedAtMs": 1795444273280,
+  "publishedAtMs": 1796675457635,
   "bundle": {
-    "version": 164,
+    "version": 166,
     "minAppVersion": "9.0.0",
-    "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/bundles/Synthetiq-Module-Bundle-164.zip",
-    "packagePath": "/kas021/Module-Testing-PL/main/bundles/Synthetiq-Module-Bundle-164.zip",
-    "sha256": "ea26f5b099db32e78dd4ac6d7c7491592b42bb5d535c7185fe6b203cc5f166a1",
+    "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/bundles/Synthetiq-Module-Bundle-166.zip",
+    "packagePath": "/kas021/Module-Testing-PL/main/bundles/Synthetiq-Module-Bundle-166.zip",
+    "sha256": "5701867c442aa9ba59a88a44b00b853d4f8b5f7a10c48d0f8e53bae28070f9fc",
     "signature": ""
   },
   "modules": [
@@ -1326,10 +1326,34 @@
         "language": "Italian (SUB ITA / ITA)",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/animeworld.png"
       }
+    },
+    {
+      "moduleId": "world-tv-live-v1",
+      "moduleFamilyId": "world-tv-live-v1",
+      "moduleIdentity": "SP-VID-116-WORLD-TV-LIVE",
+      "moduleIdentityNumber": 116,
+      "contentType": "video",
+      "version": "0.1.0-beta.2",
+      "minAppVersion": "9.0.0",
+      "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/World-TV-Live-0.1.0-beta.2.zip",
+      "packagePath": "/kas021/Module-Testing-PL/main/modules/World-TV-Live-0.1.0-beta.2.zip",
+      "sha256": "d0a4dddb5ab01a11ece701a9cabc52bf97495ed5f2c60de3294327cb0ac75dfc",
+      "signature": "",
+      "publishedAtMs": 1796675457635,
+      "presentation": {
+        "category": "Live TV",
+        "purpose": "General",
+        "recommended": false,
+        "language": "Multiple languages"
+      },
+      "changelog": [
+        "0.1.0-beta.2: Channel logos added. Every channel re-tested twice; dead, low-quality and filler channels removed.",
+        "0.1.0-beta.1: First test release. 700+ free live channels by country and category (UK, US, DE, FR, IT, ES, CA, AU, IN); geo-blocked, YouTube-only and adult entries removed."
+      ]
     }
   ],
   "signature": "",
-  "testingIdentity": "synthetiq-anime-v1:1.0.5-beta.9:413ca29d5755d5b309f1f5beff00d3ddae5c93469a792590786d69650957c613|synthetiq-anime-direct:1.0.3-beta.10:588cb9a2670082e914c33623f54c700bfc7896c470ac3c1c9ce6f3f357ca0bdd|anikoto-v4:5.0.6-beta.3:9b8806589bf7c0f3e408088b16be218d548b2cadaed6534ec91de105dcea9a27|anipm-v1:0.1.0-beta.9:696c060e7528f0a278ea618dc4d7afc79e607aa9b161580597bdf8a3e3b14ee7|anikage-v1:1.1.3:70002c6570c46129d00e71c9cf623f7b44bc2ddea2cb559933b10ede1554fff4|yflix-v1:1.1.2:6e772e78b4124f9443f89577fab90b524bf0d63ebf7af089441bed81ea05ca6f|dramacool-v1:1.0.3:abfed0370656fc7ae1c2e5e011148ffba2f982b385370c1a10aa6d891213a6e7|drama-direct-v1:0.1.0-beta.9:0374dcafd676e190fdcda6a05016510c8f3873e1b421bc049bc9eb8814e5b1ac|onepace-v3:3.0.6:9e2199589ede6aa5aeb6ebfa6cfd29543ddb04e224695d331327b86a50f08b25|animeheaven-v2-1:4.1.1-beta.1:48c550e4961f3c142c67c415924cc6cf13eefc281870645d9707c1d62ce53125|xstream-v1:1.3.5-beta.1:c2f904af7e45acfdacd354cf873daf70cc1549abd32a8b99155d2179e9c2593a|miruro-v3:4.1.3-beta.11:e561ae9ddbddea68a0988b5708808f3c90d04f13f813a0b120e2cd3d1715b194|anime-sama-v1:1.1.2:c6f6c913e0fd015dddbb7291c695c4942fe1bb05fe90ff699b502e2ee10b675e|an1me-v1:1.1.1:456c6110f16b3e6c3224131f024150d6a5f5444a97481e7fc1be782ba32c06ad|animeav1-v1:1.3.0-beta.9:833d9133c5ee4271092881aaa3e59ddf291e0f98a2ca542d635db3c16dfab943|kartoons-v1:1.1.6:51cf4eb68cc674c6d4fc334329c18b22a5074004607fb0f2a125f951e56463e3|dramafun-v3:4.0.1:b66d9cfb3f3f5dc53d273c64cf23ba006c8ee9d8ad40342ea6427fba6d825fa9|toontales-v1:3.0.1:2d9ef1b1c6795c2e4b0bb78c73a863adc6cee21ffca1b373b1d40925f95f86a0|aniworld-v1:1.3.2:0a56360b7e14e121d48fca5ec749f540751fd56c85852557efc279bc50ffd3ff|megakino-v1:1.1.5:6dd028c503a9b95e94293308cb907be6467092a523cd7480696fb54bb1647f24|weebcentral-v2:4.1.13:56bb2b59871b13964d3b39458fd51d5133a494fa1a9910b7ef81e0bc8e010840|synthetiq-manga-v1:1.0.3:048fdfbc80d490a6ff60b7250c304c2128f777ce8ec0ecf4045715d6fb6b5422|atsu-v3:4.0.5:3d6dbdb940a1c8c4b78b35cdcd72bcb997bdad30f47e0565726c64dc29e8b840|synthetiq-music-hub-v1:1.1.0:a1e755a9b5be89ebd654d5490927a4cae8268d22b092459ff1ae78977544d5cb|animeunity-v1:1.1.0-beta.3:044a8ae5854a7914161dfa2e87347d3033008c1d3edd06c9fc5f3380f35f2973|kickassanime-v3:4.2.0:4f31c3cd519a37ecf552e838f6d4e3b41fa72e8ab91f5489ff8c326b4bc8748f|shahiid-v1:2.1.3-beta.3:c553daf1fa966c9072726a72a2d3ce6937d265a8891ed70ad3c8cc377cea3d27|mugiwara-v1:1.1.0-beta.5:be79e89310c221091d52c7cc7aaf15ba5aeda2a7b87a74fe9ea66d45901be857|justanime-v1:1.0.1:4b47437fd7fa51f1a2f329ed2e6d6396c09cddd855ef0cd083b74b9ab30f890c|streamingunity-v1:1.0.5-beta.3:a2e63ae3f05b2b76a5370f6514875de05577e321fecba20e140c1becd12b4863|mangakatana-v1:1.0.2:66afbc8fea12e05663b38413d1e9ce1250ef4119f682938f1cbd10824197df30|mgread-v1:1.0.1:5045164c8fbe922533899715de5145eb9857256d02c1afd24278d95c9b179a5e|colorizedmanga-v1:1.0.0-beta.1:fa26df19a047a5253cdaee76cd6aeba701a4e2cebbc601776654b7b379a0029c|alpha-movies:0.2.0-beta.4:fa442fd94cb07e66d054d9ffa79dd7e569ba144e0db10ae8ab3b54fe2206f329|moviedb-wiki-v1:0.1.0-beta.15:78b3b4afdd3b372227ee6a4f2de3336b25a8f389593353aee8e6f315f05f0cbb|qa-fallback-anipm-v1:1.0.0-beta.1:fc2408262bfefe4daa17115068135f5d6278c0e4ed7ca53f8ac9d022b91e4d24|cimacub-v1:1.2.0:3ddee1d22400b00963d5085b92efd648f36e64128c8af0a9dffbea55b995de86|anime4up-site-v1:1.0.0-beta.10:3a28b4175a7030105490930820720fde63f9a49fffe1013cbc51d33c74668a2c|sololatino-v1:0.1.0-beta.6:8173cadef04d35710009ec663f449b290cc4645fd0063941d85a3c93f1c45893|dw-live-v1:0.1.0-beta.4:20a1bcee77a5e1f909547431f95912eb23f2d48cb3853d567d77acd547dd6405|tvapp-live-v1:0.1.0-beta.12:9c7b906afa1855a7200d9c2d99624e524a2ecc37434eb2879264a8d70f0aaeea|public-sports-live-v1:0.1.0-beta.5:41dff901e53ba0269a04b644b7a59c675dbcab4b4b40198a4b2e4040a596d094|movy-v1:0.1.0-beta.1:e66f270a9b305f8102e5ed75b37f8f03a341bfde0bb27ecd1c544ecad9ba796d|public-tv-live-v1:0.1.0-beta.5:34fc7e1a54aec2686935e681d2e1637ff51fe2ac4690d739510662ee9ac0898c|animeworld-v1:1.0.0-beta.1:f3127253ac5e1060b98b683d50142806ff6479afbf51380d03cd53e0afd667c8",
+  "testingIdentity": "synthetiq-anime-v1:1.0.5-beta.9:413ca29d5755d5b309f1f5beff00d3ddae5c93469a792590786d69650957c613|synthetiq-anime-direct:1.0.3-beta.10:588cb9a2670082e914c33623f54c700bfc7896c470ac3c1c9ce6f3f357ca0bdd|anikoto-v4:5.0.6-beta.3:9b8806589bf7c0f3e408088b16be218d548b2cadaed6534ec91de105dcea9a27|anipm-v1:0.1.0-beta.9:696c060e7528f0a278ea618dc4d7afc79e607aa9b161580597bdf8a3e3b14ee7|anikage-v1:1.1.3:70002c6570c46129d00e71c9cf623f7b44bc2ddea2cb559933b10ede1554fff4|yflix-v1:1.1.2:6e772e78b4124f9443f89577fab90b524bf0d63ebf7af089441bed81ea05ca6f|dramacool-v1:1.0.3:abfed0370656fc7ae1c2e5e011148ffba2f982b385370c1a10aa6d891213a6e7|drama-direct-v1:0.1.0-beta.9:0374dcafd676e190fdcda6a05016510c8f3873e1b421bc049bc9eb8814e5b1ac|onepace-v3:3.0.6:9e2199589ede6aa5aeb6ebfa6cfd29543ddb04e224695d331327b86a50f08b25|animeheaven-v2-1:4.1.1-beta.1:48c550e4961f3c142c67c415924cc6cf13eefc281870645d9707c1d62ce53125|xstream-v1:1.3.5-beta.1:c2f904af7e45acfdacd354cf873daf70cc1549abd32a8b99155d2179e9c2593a|miruro-v3:4.1.3-beta.11:e561ae9ddbddea68a0988b5708808f3c90d04f13f813a0b120e2cd3d1715b194|anime-sama-v1:1.1.2:c6f6c913e0fd015dddbb7291c695c4942fe1bb05fe90ff699b502e2ee10b675e|an1me-v1:1.1.1:456c6110f16b3e6c3224131f024150d6a5f5444a97481e7fc1be782ba32c06ad|animeav1-v1:1.3.0-beta.9:833d9133c5ee4271092881aaa3e59ddf291e0f98a2ca542d635db3c16dfab943|kartoons-v1:1.1.6:51cf4eb68cc674c6d4fc334329c18b22a5074004607fb0f2a125f951e56463e3|dramafun-v3:4.0.1:b66d9cfb3f3f5dc53d273c64cf23ba006c8ee9d8ad40342ea6427fba6d825fa9|toontales-v1:3.0.1:2d9ef1b1c6795c2e4b0bb78c73a863adc6cee21ffca1b373b1d40925f95f86a0|aniworld-v1:1.3.2:0a56360b7e14e121d48fca5ec749f540751fd56c85852557efc279bc50ffd3ff|megakino-v1:1.1.5:6dd028c503a9b95e94293308cb907be6467092a523cd7480696fb54bb1647f24|weebcentral-v2:4.1.13:56bb2b59871b13964d3b39458fd51d5133a494fa1a9910b7ef81e0bc8e010840|synthetiq-manga-v1:1.0.3:048fdfbc80d490a6ff60b7250c304c2128f777ce8ec0ecf4045715d6fb6b5422|atsu-v3:4.0.5:3d6dbdb940a1c8c4b78b35cdcd72bcb997bdad30f47e0565726c64dc29e8b840|synthetiq-music-hub-v1:1.1.0:a1e755a9b5be89ebd654d5490927a4cae8268d22b092459ff1ae78977544d5cb|animeunity-v1:1.1.0-beta.3:044a8ae5854a7914161dfa2e87347d3033008c1d3edd06c9fc5f3380f35f2973|kickassanime-v3:4.2.0:4f31c3cd519a37ecf552e838f6d4e3b41fa72e8ab91f5489ff8c326b4bc8748f|shahiid-v1:2.1.3-beta.3:c553daf1fa966c9072726a72a2d3ce6937d265a8891ed70ad3c8cc377cea3d27|mugiwara-v1:1.1.0-beta.5:be79e89310c221091d52c7cc7aaf15ba5aeda2a7b87a74fe9ea66d45901be857|justanime-v1:1.0.1:4b47437fd7fa51f1a2f329ed2e6d6396c09cddd855ef0cd083b74b9ab30f890c|streamingunity-v1:1.0.5-beta.3:a2e63ae3f05b2b76a5370f6514875de05577e321fecba20e140c1becd12b4863|mangakatana-v1:1.0.2:66afbc8fea12e05663b38413d1e9ce1250ef4119f682938f1cbd10824197df30|mgread-v1:1.0.1:5045164c8fbe922533899715de5145eb9857256d02c1afd24278d95c9b179a5e|colorizedmanga-v1:1.0.0-beta.1:fa26df19a047a5253cdaee76cd6aeba701a4e2cebbc601776654b7b379a0029c|alpha-movies:0.2.0-beta.4:fa442fd94cb07e66d054d9ffa79dd7e569ba144e0db10ae8ab3b54fe2206f329|moviedb-wiki-v1:0.1.0-beta.15:78b3b4afdd3b372227ee6a4f2de3336b25a8f389593353aee8e6f315f05f0cbb|qa-fallback-anipm-v1:1.0.0-beta.1:fc2408262bfefe4daa17115068135f5d6278c0e4ed7ca53f8ac9d022b91e4d24|cimacub-v1:1.2.0:3ddee1d22400b00963d5085b92efd648f36e64128c8af0a9dffbea55b995de86|anime4up-site-v1:1.0.0-beta.10:3a28b4175a7030105490930820720fde63f9a49fffe1013cbc51d33c74668a2c|sololatino-v1:0.1.0-beta.6:8173cadef04d35710009ec663f449b290cc4645fd0063941d85a3c93f1c45893|dw-live-v1:0.1.0-beta.4:20a1bcee77a5e1f909547431f95912eb23f2d48cb3853d567d77acd547dd6405|tvapp-live-v1:0.1.0-beta.12:9c7b906afa1855a7200d9c2d99624e524a2ecc37434eb2879264a8d70f0aaeea|public-sports-live-v1:0.1.0-beta.5:41dff901e53ba0269a04b644b7a59c675dbcab4b4b40198a4b2e4040a596d094|movy-v1:0.1.0-beta.1:e66f270a9b305f8102e5ed75b37f8f03a341bfde0bb27ecd1c544ecad9ba796d|public-tv-live-v1:0.1.0-beta.5:34fc7e1a54aec2686935e681d2e1637ff51fe2ac4690d739510662ee9ac0898c|animeworld-v1:1.0.0-beta.1:f3127253ac5e1060b98b683d50142806ff6479afbf51380d03cd53e0afd667c8|world-tv-live-v1:0.1.0-beta.2:d0a4dddb5ab01a11ece701a9cabc52bf97495ed5f2c60de3294327cb0ac75dfc",
   "artworkModules": [
     {
       "id": "flux-featured",
@@ -1348,7 +1372,7 @@
       "config": {
         "minAppVersion": "9.0.74"
       },
-      "signature": "y7W9mtaIGF5jp5D3uKh1tgGwVbsP5J+YH1vwb7pdf7ZjQx7v7aLsuHsrDeqgYSUaVoPdNrK3ZH9gTt43a2Ho3Q=="
+      "signature": "kcVvk5MNZW6pMisKq+ygfiqvCEMUDUGF2U2//xgimhe24Z6qS//vEpcX2r5OPWKBMWreiHzu92Y1LNkADMJkyw=="
     }
   ],
   "metadataProviders": [
@@ -1359,11 +1383,11 @@
       "kind": "calendar",
       "endpoint": "https://one.synthetiq.uk/player/metadata/v1/calendar",
       "config": {},
-      "signature": "Dg0B4IE6zOMy7DeafTwOQYz6J6Fobi6fWZHqG4KxGtXGaQwu5sGq584dLU9erBrLmUf8yNLXJGRyuKvvSnKGOA=="
+      "signature": "BiUy5wG/WojQ416ru3yTYC8fTijLrLBDEC135CjTE5bSmr8BmzMBSg3N0IFHiwyeaZ0+MLy4RFslJZnsceCeAQ=="
     }
   ],
   "defaultModules": {
     "image": "weebcentral-v2"
   },
-  "defaultModulesSignature": "6AucO4Wx67upH2VnG0r0JDYoP1HJ7BAi8mRpeTT/7qmFBsdJFtpLYHabuxMk8b2ohcHYXgon4XXj49NEq0HoiA=="
+  "defaultModulesSignature": "K4Zrupzb5sFSZYQYF2SKzSRaeYPWtR6ovJ4gi1X8PZWDna1cq6ejsQ9/118l7QNOuGaXy3l6lU625KGP2/QVDQ=="
 }

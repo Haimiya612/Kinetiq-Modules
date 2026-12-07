@@ -920,6 +920,11 @@
       "reason": "Highest eligible version in latest channel"
     },
     {
+      "moduleId": "world-tv-live-v1",
+      "selected": "synthetiq-player-testing:world-tv-live-v1",
+      "reason": "Highest eligible version in latest channel"
+    },
+    {
       "moduleId": "xstream-v1",
       "selected": "synthetiq-player:xstream-v1",
       "reason": "Highest eligible version in latest channel"
