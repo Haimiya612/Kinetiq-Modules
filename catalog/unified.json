@@ -867,7 +867,7 @@
       "key": "synthetiq-player:movy-v1",
       "id": "movy-v1",
       "name": "Movy",
-      "version": "0.1.0-beta.5",
+      "version": "0.1.0-beta.6",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -877,9 +877,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "ce2117267331d270dc03661952533b11d6c314ba2614d34587a02c8401534473",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.5/Movy-0.1.0-beta.5.zip",
-      "releaseNotes": "0.1.0-beta.5: Subtitles fixed. Many titles (e.g. Prison Break, Breaking Bad, Dune) showed no subtitles because the first servers asked carry none and real WebVTT files named \".m3u8\" were discarded. Those files are now checked and kept, and when the playing servers have no working English track the next servers are asked for subtitles only (bounded to about 3.5 s). Dead default English tracks are dropped and duplicate languages merged.",
+      "upstreamSHA256": "b0a0d023b7eaec75c9d3f224adbcc169c2c375517c3111103fabaa520c53081b",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.6/Movy-0.1.0-beta.6.zip",
+      "releaseNotes": "0.1.0-beta.6: Faster start. A server wave no longer waits for its slowest server: once one original-audio route is verified, the others get 1.5 s to join as backups and playback starts (Inception ~6 s -> ~2 s, Gladiator ~10 s -> ~4 s in testing). Search now puts the most popular exact-title match first (\"The Batman\" opens the 2022 film, not the 2004 series). Qualities and captions unchanged.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -3468,5 +3468,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "73be8072f0de906ff1a5dda1f5ff0270167a0d633bb288662fe6ee6c9fbc4a59"
+  "sourceSnapshotSHA256": "159c2a26f8f41b94070591c5b64bc88bbd609df203fc251e0be538e8919834d4"
 }

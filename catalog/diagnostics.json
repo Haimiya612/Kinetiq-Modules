@@ -439,8 +439,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:movy-v1",
-          "version": "0.1.0-beta.5",
-          "sha256": "ce2117267331d270dc03661952533b11d6c314ba2614d34587a02c8401534473",
+          "version": "0.1.0-beta.6",
+          "sha256": "b0a0d023b7eaec75c9d3f224adbcc169c2c375517c3111103fabaa520c53081b",
           "identityMatches": true
         },
         {
