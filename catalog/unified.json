@@ -3,7 +3,7 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 162,
+  "entryCount": 163,
   "nativeZipCandidates": 45,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
@@ -39,7 +39,7 @@
       "key": "synthetiq-manga",
       "repository": "Synthetiq-HQ/synthetiq-manga-sources",
       "format": "synthetiq-manga-js",
-      "entries": 47,
+      "entries": 48,
       "stale": false
     },
     {
@@ -2040,6 +2040,27 @@
       "limitations": "Catalogue metadata is not runtime or playback certification."
     },
     {
+      "key": "synthetiq-manga:books-owned-pi-qa-v1",
+      "id": "books-owned-pi-qa-v1",
+      "name": "Synthetiq Manga",
+      "version": "0.1.9",
+      "contentType": "pageImages",
+      "status": "active",
+      "releaseTrack": "beta",
+      "format": "synthetiq-manga-js",
+      "upstream": "Synthetiq-HQ/synthetiq-manga-sources",
+      "upstreamIndex": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/index.json",
+      "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/books-owned-pi-qa/manifest.json",
+      "standaloneURL": null,
+      "upstreamMinAppVersion": null,
+      "upstreamSHA256": "712d35419b1af269d765ee3f9d7a4c0800efbd5462499031f255033aa5851cb8",
+      "packageURL": null,
+      "releaseNotes": null,
+      "installability": "metadata-only",
+      "selectedForKinetiq": false,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
       "key": "synthetiq-manga:atsu",
       "id": "atsu",
       "name": "Atsu",
@@ -3468,5 +3489,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "159c2a26f8f41b94070591c5b64bc88bbd609df203fc251e0be538e8919834d4"
+  "sourceSnapshotSHA256": "4aac8cf902cfc738e8812daa57f83743c96b373eac7204bb9b6839ef4ddc5fe5"
 }
