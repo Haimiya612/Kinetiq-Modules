@@ -2084,8 +2084,8 @@
     {
       "key": "synthetiq-manga:synthetiq-manga-v1",
       "id": "synthetiq-manga-v1",
-      "name": "SynManga",
-      "version": "1.0.3",
+      "name": "SynManga (English only)",
+      "version": "1.0.4",
       "contentType": "pageImages",
       "status": "active",
       "releaseTrack": "beta",
@@ -2095,7 +2095,7 @@
       "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/synthetiq-manga/manifest.json",
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "e72fef878ec794a08ddf94889b86a6cff668a51bf7a2eb68523f29ef12b40ab2",
+      "upstreamSHA256": "6bdc69b70b1bc5d4a8a6ea8bc3ad7ea162f6f3f24391628bc4ab560e844fd89f",
       "packageURL": null,
       "releaseNotes": null,
       "installability": "metadata-only",
@@ -3489,5 +3489,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "367eb122dbb0ab4443fe48d627b76a0355b05792c45972eb988b5cfba692168b"
+  "sourceSnapshotSHA256": "f17ed1462efd557b051d75b52f5f1790440989171682e9508e8899e504453f41"
 }
