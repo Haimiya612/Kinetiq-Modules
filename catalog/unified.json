@@ -3,7 +3,7 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 163,
+  "entryCount": 164,
   "nativeZipCandidates": 45,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
@@ -18,7 +18,7 @@
       "key": "synthetiq-player",
       "repository": "kas021/Synthetiq-Modules",
       "format": "synthetiq-player-zip",
-      "entries": 45,
+      "entries": 46,
       "stale": false
     },
     {
@@ -1011,6 +1011,27 @@
       "limitations": "Catalogue metadata is not runtime or playback certification."
     },
     {
+      "key": "synthetiq-player:world-tv-live-v1",
+      "id": "world-tv-live-v1",
+      "name": "World TV Live",
+      "version": "0.1.0-beta.3",
+      "contentType": "video",
+      "status": "unspecified",
+      "releaseTrack": null,
+      "format": "synthetiq-player-zip",
+      "upstream": "kas021/Synthetiq-Modules",
+      "upstreamIndex": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/repository.json",
+      "manifestURL": null,
+      "standaloneURL": null,
+      "upstreamMinAppVersion": "9.0.112",
+      "upstreamSHA256": "1b8d610d473c789e6f145fe8c949d738b27d41f20a4bbb69b3b5a7d221ce4afa",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-world-tv-live-v1-v0.1.0-beta.3/World-TV-Live-0.1.0-beta.3.zip",
+      "releaseNotes": "0.1.0-beta.3: First release in the main repository. 354 free public channels with logos: UK, US, world news, sports, kids, music, entertainment and documentary, plus Germany, France, Italy, Spain, Canada and India. Availability depends on each broadcaster. Requires Player 9.0.112 or later.",
+      "installability": "candidate-zip",
+      "selectedForKinetiq": true,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
       "key": "synthetiq-player:serienstream-v1",
       "id": "serienstream-v1",
       "name": "SerienStream",
@@ -1994,7 +2015,7 @@
       "packageURL": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/World-TV-Live-0.1.0-beta.2.zip",
       "releaseNotes": "0.1.0-beta.2: Channel logos added. Every channel re-tested twice; dead, low-quality and filler channels removed.",
       "installability": "candidate-zip",
-      "selectedForKinetiq": true,
+      "selectedForKinetiq": false,
       "limitations": "Catalogue metadata is not runtime or playback certification."
     },
     {
@@ -3489,5 +3510,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "f17ed1462efd557b051d75b52f5f1790440989171682e9508e8899e504453f41"
+  "sourceSnapshotSHA256": "ed6ca6028f879f25fe0c76e6fc2bac2304f7154402b742a46cf79a7329bf2591"
 }

@@ -614,6 +614,24 @@
       ]
     },
     {
+      "moduleId": "world-tv-live-v1",
+      "selected": "synthetiq-player:world-tv-live-v1",
+      "alternatives": [
+        {
+          "key": "synthetiq-player:world-tv-live-v1",
+          "version": "0.1.0-beta.3",
+          "sha256": "1b8d610d473c789e6f145fe8c949d738b27d41f20a4bbb69b3b5a7d221ce4afa",
+          "identityMatches": true
+        },
+        {
+          "key": "synthetiq-player-testing:world-tv-live-v1",
+          "version": "0.1.0-beta.2",
+          "sha256": "d0a4dddb5ab01a11ece701a9cabc52bf97495ed5f2c60de3294327cb0ac75dfc",
+          "identityMatches": true
+        }
+      ]
+    },
+    {
       "moduleId": "xstream-v1",
       "selected": "synthetiq-player:xstream-v1",
       "alternatives": [
@@ -921,7 +939,7 @@
     },
     {
       "moduleId": "world-tv-live-v1",
-      "selected": "synthetiq-player-testing:world-tv-live-v1",
+      "selected": "synthetiq-player:world-tv-live-v1",
       "reason": "Highest eligible version in latest channel"
     },
     {
