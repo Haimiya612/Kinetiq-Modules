@@ -336,7 +336,7 @@
       "moduleIdentityNumber": 287,
       "contentType": "video",
       "version": "1.2.0",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-cimacub-v1-v1.2.0/CimaClub-1.2.0.zip",
+      "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/CimaClub-1.2.0.zip",
       "sha256": "3ddee1d22400b00963d5085b92efd648f36e64128c8af0a9dffbea55b995de86",
       "presentation": {
         "category": "Movies & TV",
@@ -345,7 +345,7 @@
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/cimacub.png?v=20261005-1",
         "recommended": false
       },
-      "publishedAtMs": 1784986932868,
+      "publishedAtMs": 1791569150814,
       "changelog": [
         "1.2.0: Fixes the episode failures reported on this source. The site repeats its players in a download section that can carry a mirror the server list omits - those extra mirrors are now used too, so episodes whose three listed servers were all deleted play again instead of reporting no link. No identity change.",
         "1.1.0: Much faster home screen (the newest row and the three themed rows now load together instead of one after another: measured 8.4s -> 1.3s), plus verified server handling. Only the mirror family that can actually deliver video is offered: the site's DoodStream servers sit behind a bot wall, and its cybervynx servers were traced to playlists filled with ad images rather than video, so they are skipped instead of showing an option that cannot play. Source-side note: individual mirrors often go dead at the host - those episodes report honestly that no link is available rather than playing nothing.",
@@ -582,9 +582,9 @@
       "moduleIdentity": "SP-VID-062-MEGAKINO",
       "moduleIdentityNumber": 62,
       "contentType": "video",
-      "version": "1.1.6-beta.3",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.3/MegaKino-1.1.6-beta.3.zip",
-      "sha256": "7793091f9a0ab6cb8075b24d669f6d72fd00e95da57eb58edb5147ce0bd6942d",
+      "version": "1.1.6-beta.4",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.4/MegaKino-1.1.6-beta.4.zip",
+      "sha256": "7d268003bc4c4344a9020192e87f7a2db2881134738c11bdf780a8cb73cc90d9",
       "presentation": {
         "category": "Movies",
         "purpose": "German Movies & Series",
@@ -594,12 +594,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.6-beta.4: Works again after the site moved address (search and playback were broken for everyone). Follows future site moves, tries video hosts at the same time, and skips hosts that send a broken file. Test: 11/12 titles play (0/12 before).",
         "1.1.6-beta.3: Fixes search and playback after the site moved to megakino30; the module now follows future domain moves automatically. German dub played on 6 of 6 test titles.",
         "1.1.6-beta.2: The source moved again (megakino28). The resolver now follows longer redirect chains and probes the next numbered hosts, so further moves are followed automatically. German dub is still never returned for a Sub request.",
         "1.1.6-beta.2: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 16/20, up from 0/20. Exact-byte Flutter runtime passed.",
         "1.1.5: Fixed the module not working — the source moved to a new address again and the module kept calling the old one, which broke the source's login handshake. Search came back empty and nothing played. The module now asks the source where it lives and follows its own redirect on start, so the next move is followed automatically.",
-        "1.1.5: Verified before release — a movie and a series both play with real video segments, on both app lines (8.5.33 and 9.0.71), release gate ALL_PASSED.",
-        "1.1.4: Search fixed — the source moved to a new domain and switched to GET-based search; the module now follows the current host safely and uses the new search format, with pagination. Searching for series and movies works again."
+        "1.1.5: Verified before release — a movie and a series both play with real video segments, on both app lines (8.5.33 and 9.0.71), release gate ALL_PASSED."
       ]
     },
     {
@@ -659,17 +659,18 @@
       "moduleIdentity": "SP-VID-076-MOVY",
       "moduleIdentityNumber": 76,
       "contentType": "video",
-      "version": "0.1.0-beta.6",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.6/Movy-0.1.0-beta.6.zip",
-      "sha256": "b0a0d023b7eaec75c9d3f224adbcc169c2c375517c3111103fabaa520c53081b",
+      "version": "0.1.0-beta.7",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.7/Movy-0.1.0-beta.7.zip",
+      "sha256": "db710ebe8dafb51b53be0d1c760b3d35098675f2d708cf86eae317b982175bbf",
       "presentation": {
         "category": "Movies & TV",
-        "purpose": "Movies & TV (Beta)",
+        "purpose": "Movies & TV",
         "language": "Original audio; source subtitles",
-        "recommended": false
+        "recommended": true
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "0.1.0-beta.7: More reliable. Skips wrong-length and wrong-episode streams, starts at 1080p instead of 4K (4K is still in the quality menu) so films stop buffering, retries brief server errors, drops three dead servers and adds a backup source for when the main servers fail. 28 test titles: 27/28 and 28/28 playable (was 26/28 and 27/28).",
         "0.1.0-beta.6: Faster start. A server wave no longer waits for its slowest server: once one original-audio route is verified, the others get 1.5 s to join as backups and playback starts (Inception ~6 s -> ~2 s, Gladiator ~10 s -> ~4 s in testing). Search now puts the most popular exact-title match first (\"The Batman\" opens the 2022 film, not the 2004 series). Qualities and captions unchanged.",
         "0.1.0-beta.5: Subtitles fixed. Many titles (e.g. Prison Break, Breaking Bad, Dune) showed no subtitles because the first servers asked carry none and real WebVTT files named \".m3u8\" were discarded. Those files are now checked and kept, and when the playing servers have no working English track the next servers are asked for subtitles only (bounded to about 3.5 s). Dead default English tracks are dropped and duplicate languages merged.",
         "0.1.0-beta.5: Tested on the V9 app runtime: working English subtitles on 20/21 sample titles (was 6/21), every title still plays; timing spot-checked against the spoken audio at 0:25, 10:00 and 20:00.",
@@ -795,9 +796,9 @@
       "moduleIdentity": "SP-VID-086-SERIENSTREAM",
       "moduleIdentityNumber": 86,
       "contentType": "video",
-      "version": "0.2.0-beta.2",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-serienstream-v1-v0.2.0-beta.2/SerienStream-0.2.0-beta.2.zip",
-      "sha256": "6edc9cf5302e38d093e693a5f7b5f72e78f5d63fb89242008d30d352a0b6bfa2",
+      "version": "0.2.0-beta.3",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-serienstream-v1-v0.2.0-beta.3/SerienStream-0.2.0-beta.3.zip",
+      "sha256": "b21a0c2e9b8fbd03aa045e17535507c89bc7f61028d5d188e6d5bbcd683b2ebf",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "German Series (DE/EN)",
@@ -811,6 +812,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "0.2.0-beta.3: Playback now works in the app, including later episodes in the same session. Finds exact titles like \"Dark\" and \"Friends\"; long shows no longer fail to open (first 32 seasons shown). Test: 12/12 and 12/12 titles play (0/12 before).",
         "0.2.0-beta.2: Fixes installation failing on all app versions (request limits were above what the app allows).",
         "0.2.0-beta.1: First release. German/English series catalogue with search, details, full episode lists and per-episode language choice. Playback solves the site's ALTCHA proof-of-work inside the module and returns the hoster HLS master, so no server or user interaction is needed. Series and episode pages are fully browsable when playback fails."
       ]
@@ -875,9 +877,9 @@
       "moduleIdentity": "SP-VID-065-STREAMINGUNITY",
       "moduleIdentityNumber": 65,
       "contentType": "video",
-      "version": "1.0.5-beta.3",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-streamingunity-v1-v1.0.5-beta.3/StreamingUnity-1.0.5-beta.3.zip",
-      "sha256": "a2e63ae3f05b2b76a5370f6514875de05577e321fecba20e140c1becd12b4863",
+      "version": "1.0.5-beta.4",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-streamingunity-v1-v1.0.5-beta.4/StreamingUnity-1.0.5-beta.4.zip",
+      "sha256": "08003bd8e9c6847a154a93b325ba50fbb096a289c13a18c352daa807091170e2",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "StreamingUnity Movies & TV",
@@ -886,12 +888,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.0.5-beta.4: Subtitles now load. Tracks are delivered as real WebVTT files instead of playlists the player could not read (0 of 100 test tracks loaded before, 100 of 100 now).",
         "1.0.5-beta.3: The site and its old player host are blocked or offline. Search, details, episodes and Home now use a TMDB catalogue; playback uses the VixSrc player and only returns streams with an Italian audio track, labelled Dub (never shown as Sub).",
         "1.0.5-beta.3: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 20/20, up from 0/20. Exact-byte Flutter runtime passed for a film and a series. Links saved from the old site may not resolve.",
         "1.0.4: Fixed episode routing by using the current title ID plus episode ID iframe endpoint",
         "1.0.4: Prevented unrelated Gravitas Ventures or Paramount media from being returned for One Piece episodes",
-        "1.0.4: Verified distinct episode 1 and episode 2 HLS routes for SUB and DUB",
-        "1.0.3: Added StreamingUnity movie and TV catalogue with home discovery, search, title details, and multi-season episode mapping"
+        "1.0.4: Verified distinct episode 1 and episode 2 HLS routes for SUB and DUB"
       ]
     },
     {
@@ -1079,7 +1081,7 @@
         "purpose": "Movies & TV Shows (HD Streams)",
         "language": "English",
         "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/yflix.png",
-        "recommended": true
+        "recommended": false
       },
       "publishedAtMs": 1784986932868,
       "changelog": [

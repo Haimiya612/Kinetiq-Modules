@@ -2,24 +2,6 @@
   "schemaVersion": 1,
   "duplicateZipIDs": [
     {
-      "moduleId": "alpha-movies",
-      "selected": "synthetiq-player:alpha-movies",
-      "alternatives": [
-        {
-          "key": "synthetiq-player:alpha-movies",
-          "version": "0.2.0-beta.5",
-          "sha256": "c5b7a8174a958409c4633ce0622684f67f88e67a3c417d4c57775b3ae5544257",
-          "identityMatches": true
-        },
-        {
-          "key": "synthetiq-player-testing:alpha-movies",
-          "version": "0.2.0-beta.4",
-          "sha256": "fa442fd94cb07e66d054d9ffa79dd7e569ba144e0db10ae8ab3b54fe2206f329",
-          "identityMatches": true
-        }
-      ]
-    },
-    {
       "moduleId": "an1me-v1",
       "selected": "synthetiq-player:an1me-v1",
       "alternatives": [
@@ -218,24 +200,6 @@
       ]
     },
     {
-      "moduleId": "cimacub-v1",
-      "selected": "synthetiq-player:cimacub-v1",
-      "alternatives": [
-        {
-          "key": "synthetiq-player:cimacub-v1",
-          "version": "1.2.0",
-          "sha256": "3ddee1d22400b00963d5085b92efd648f36e64128c8af0a9dffbea55b995de86",
-          "identityMatches": true
-        },
-        {
-          "key": "synthetiq-player-testing:cimacub-v1",
-          "version": "1.2.0",
-          "sha256": "3ddee1d22400b00963d5085b92efd648f36e64128c8af0a9dffbea55b995de86",
-          "identityMatches": true
-        }
-      ]
-    },
-    {
       "moduleId": "drama-direct-v1",
       "selected": "synthetiq-player:drama-direct-v1",
       "alternatives": [
@@ -385,8 +349,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:megakino-v1",
-          "version": "1.1.6-beta.3",
-          "sha256": "7793091f9a0ab6cb8075b24d669f6d72fd00e95da57eb58edb5147ce0bd6942d",
+          "version": "1.1.6-beta.4",
+          "sha256": "7d268003bc4c4344a9020192e87f7a2db2881134738c11bdf780a8cb73cc90d9",
           "identityMatches": true
         },
         {
@@ -416,31 +380,13 @@
       ]
     },
     {
-      "moduleId": "moviedb-wiki-v1",
-      "selected": "synthetiq-player:moviedb-wiki-v1",
-      "alternatives": [
-        {
-          "key": "synthetiq-player:moviedb-wiki-v1",
-          "version": "0.1.0-beta.27",
-          "sha256": "f05fc55ccdf874a17bbd34b9f4e0f6c02e4075a2593a8c8f2ddb4500ab42e2d9",
-          "identityMatches": true
-        },
-        {
-          "key": "synthetiq-player-testing:moviedb-wiki-v1",
-          "version": "0.1.0-beta.15",
-          "sha256": "78b3b4afdd3b372227ee6a4f2de3336b25a8f389593353aee8e6f315f05f0cbb",
-          "identityMatches": true
-        }
-      ]
-    },
-    {
       "moduleId": "movy-v1",
       "selected": "synthetiq-player:movy-v1",
       "alternatives": [
         {
           "key": "synthetiq-player:movy-v1",
-          "version": "0.1.0-beta.6",
-          "sha256": "b0a0d023b7eaec75c9d3f224adbcc169c2c375517c3111103fabaa520c53081b",
+          "version": "0.1.0-beta.7",
+          "sha256": "db710ebe8dafb51b53be0d1c760b3d35098675f2d708cf86eae317b982175bbf",
           "identityMatches": true
         },
         {
@@ -547,8 +493,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:streamingunity-v1",
-          "version": "1.0.5-beta.3",
-          "sha256": "a2e63ae3f05b2b76a5370f6514875de05577e321fecba20e140c1becd12b4863",
+          "version": "1.0.5-beta.4",
+          "sha256": "08003bd8e9c6847a154a93b325ba50fbb096a289c13a18c352daa807091170e2",
           "identityMatches": true
         },
         {
@@ -729,8 +675,8 @@
   "selectionDecisions": [
     {
       "moduleId": "alpha-movies",
-      "selected": "synthetiq-player:alpha-movies",
-      "reason": "Highest eligible version in latest channel"
+      "selected": "retained:alpha-movies",
+      "reason": "Retained previous package: Prevented version downgrade"
     },
     {
       "moduleId": "an1me-v1",
@@ -794,7 +740,7 @@
     },
     {
       "moduleId": "cimacub-v1",
-      "selected": "synthetiq-player:cimacub-v1",
+      "selected": "synthetiq-player-testing:cimacub-v1",
       "reason": "Highest eligible version in latest channel"
     },
     {
@@ -859,8 +805,8 @@
     },
     {
       "moduleId": "moviedb-wiki-v1",
-      "selected": "synthetiq-player:moviedb-wiki-v1",
-      "reason": "Highest eligible version in latest channel"
+      "selected": "retained:moviedb-wiki-v1",
+      "reason": "Retained previous package: Prevented version downgrade"
     },
     {
       "moduleId": "movy-v1",
