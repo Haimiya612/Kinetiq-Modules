@@ -43,8 +43,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:anikoto-v4",
-          "version": "5.0.6-beta.3",
-          "sha256": "58c85822abc9bb59430ff8c9f8e6d2580973f43628a2828b50822fcc0ce72d4e",
+          "version": "5.0.6-beta.4",
+          "sha256": "9539d18000ef65e8cf2265f881907fde1376834b62e630404973d3ba674ff062",
           "identityMatches": true
         },
         {
@@ -169,8 +169,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:anipm-v1",
-          "version": "0.1.0-beta.10",
-          "sha256": "757e4f5e5afcb23cdf1ad30717d92471f249ae552db8c2c095a3b455c231f66e",
+          "version": "0.1.0-beta.11",
+          "sha256": "074814e054189b619dbf15bf4928caa17a85939fcd4b82e92ec56640a0a06a0a",
           "identityMatches": true
         },
         {
@@ -223,8 +223,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:dramacool-v1",
-          "version": "1.0.4",
-          "sha256": "5c3cd962d312b3038fae6f188c5a67132797d6819ac7c4c8df96a7e9595d3370",
+          "version": "1.0.5-beta.1",
+          "sha256": "164301da3243ed80e72d18fb05ffc1aa7911adeb2b3e1f22ca60ea4b9590845d",
           "identityMatches": true
         },
         {
@@ -331,8 +331,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:kickassanime-v3",
-          "version": "4.2.0",
-          "sha256": "4f31c3cd519a37ecf552e838f6d4e3b41fa72e8ab91f5489ff8c326b4bc8748f",
+          "version": "4.2.1",
+          "sha256": "16929b9eb8f6308f39aaede69abc81fec095aa9a2192a2d09ae47faf742bd6e2",
           "identityMatches": true
         },
         {
@@ -373,8 +373,8 @@
         },
         {
           "key": "synthetiq-player:miruro-v3",
-          "version": "4.1.3-beta.7",
-          "sha256": "22a8b23b18e8279069c52ea3e455a834b50aca0c7840420eea688c6777d83209",
+          "version": "4.1.3-beta.8",
+          "sha256": "193d0ca3cf6db28e75264a38720faafcfb953c66f1706d2de44955844087a596",
           "identityMatches": true
         }
       ]
@@ -511,8 +511,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:synthetiq-anime-direct",
-          "version": "1.0.3-beta.14",
-          "sha256": "619fe46e235fb413d357a6b443cd371df40196cfc9d76036aa683967efddc90a",
+          "version": "1.0.3-beta.15",
+          "sha256": "610a8080412992e659b61950883da126ea2fc632dff5b46a4c930e98ee54064a",
           "identityMatches": true
         },
         {
@@ -529,8 +529,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:synthetiq-anime-v1",
-          "version": "1.0.5-beta.10",
-          "sha256": "f8f5fd28ee5b03d287e88c9db0dd89c076d966a49442cd642a03fdec4dd2cd0d",
+          "version": "1.0.5-beta.11",
+          "sha256": "e3b05fc13f9e2f3165e7f27ada057435ba90b8b18a7cce19d10ec41f5d88cfb1",
           "identityMatches": true
         },
         {
@@ -899,14 +899,6 @@
       "reason": "Highest eligible version in latest channel"
     }
   ],
-  "checksumConflicts": [
-    {
-      "moduleId": "anikoto-v4",
-      "entries": [
-        "synthetiq-player-testing:anikoto-v4",
-        "synthetiq-player:anikoto-v4"
-      ]
-    }
-  ],
+  "checksumConflicts": [],
   "staleUpstreams": []
 }
