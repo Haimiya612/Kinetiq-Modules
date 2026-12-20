@@ -583,32 +583,14 @@
       "alternatives": [
         {
           "key": "synthetiq-player:xstream-v1",
-          "version": "1.3.5-beta.4",
-          "sha256": "f8aecacb446e26ad4109daf3d3fc321d2cf2627ad52a5a730921023f8953e38d",
+          "version": "1.3.5-beta.5",
+          "sha256": "53a009cfc89159d5f3050ff2a340ff8811a7a1cc8f5b499fcf3d57f3bcfd60d9",
           "identityMatches": true
         },
         {
           "key": "synthetiq-player-testing:xstream-v1",
           "version": "1.3.5-beta.1",
           "sha256": "c2f904af7e45acfdacd354cf873daf70cc1549abd32a8b99155d2179e9c2593a",
-          "identityMatches": true
-        }
-      ]
-    },
-    {
-      "moduleId": "yflix-v1",
-      "selected": "synthetiq-player:yflix-v1",
-      "alternatives": [
-        {
-          "key": "synthetiq-player:yflix-v1",
-          "version": "1.1.3-beta.2",
-          "sha256": "9054a75b9f2700f567468c8e50091638a048810d788b1df5d3444fa6cd02b683",
-          "identityMatches": true
-        },
-        {
-          "key": "synthetiq-player-testing:yflix-v1",
-          "version": "1.1.2",
-          "sha256": "6e772e78b4124f9443f89577fab90b524bf0d63ebf7af089441bed81ea05ca6f",
           "identityMatches": true
         }
       ]
@@ -895,8 +877,8 @@
     },
     {
       "moduleId": "yflix-v1",
-      "selected": "synthetiq-player:yflix-v1",
-      "reason": "Highest eligible version in latest channel"
+      "selected": "retained:yflix-v1",
+      "reason": "Retained previous package: Prevented version downgrade"
     }
   ],
   "checksumConflicts": [],
