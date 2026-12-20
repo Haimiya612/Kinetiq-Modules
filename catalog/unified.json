@@ -3,7 +3,7 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 199,
+  "entryCount": 201,
   "nativeZipCandidates": 45,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
@@ -39,7 +39,7 @@
       "key": "synthetiq-manga",
       "repository": "Synthetiq-HQ/synthetiq-manga-sources",
       "format": "synthetiq-manga-js",
-      "entries": 84,
+      "entries": 86,
       "stale": false
     },
     {
@@ -2504,10 +2504,10 @@
     {
       "key": "synthetiq-manga:poseidon-scans",
       "id": "poseidon-scans",
-      "name": "Poseidon Scans (Retired)",
-      "version": "1.0.4",
+      "name": "Poseidon Scans",
+      "version": "1.0.5",
       "contentType": "pageImages",
-      "status": "retired",
+      "status": "active",
       "releaseTrack": "beta",
       "format": "synthetiq-manga-js",
       "upstream": "Synthetiq-HQ/synthetiq-manga-sources",
@@ -2515,7 +2515,7 @@
       "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/poseidon-scans/manifest.json",
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "a4a9107adf192bdcd563a7701790039c6ede5767f88871b6820224db999fa013",
+      "upstreamSHA256": "3d434722e60d007aa9084326e66fda88b09a0f271f0ebfea9e4e9c86519edfc6",
       "packageURL": null,
       "releaseNotes": null,
       "installability": "metadata-only",
@@ -2631,7 +2631,7 @@
       "key": "synthetiq-manga:asura-scans",
       "id": "asura-scans",
       "name": "Asura Scans",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "contentType": "pageImages",
       "status": "active",
       "releaseTrack": "beta",
@@ -2641,7 +2641,7 @@
       "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/asura-scans/manifest.json",
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "f147774fa720add6ab3393794e95c68d0a69c3e253a00ffc6c87f30f2fd23f2f",
+      "upstreamSHA256": "a66282c830f53dde24c747932efc0996d4d5f6afa3b90c7ddc190483c95f170e",
       "packageURL": null,
       "releaseNotes": null,
       "installability": "metadata-only",
@@ -3321,6 +3321,27 @@
       "limitations": "Catalogue metadata is not runtime or playback certification."
     },
     {
+      "key": "synthetiq-manga:aniverse",
+      "id": "aniverse",
+      "name": "Aniverse",
+      "version": "0.1.0",
+      "contentType": "pageImages",
+      "status": "active",
+      "releaseTrack": "beta",
+      "format": "synthetiq-manga-js",
+      "upstream": "Synthetiq-HQ/synthetiq-manga-sources",
+      "upstreamIndex": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/index.json",
+      "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/aniverse/manifest.json",
+      "standaloneURL": null,
+      "upstreamMinAppVersion": null,
+      "upstreamSHA256": "cd3bc1a0749442669649e26fa693bd94745f317f20c28a9bfef4a33a61a4d03b",
+      "packageURL": null,
+      "releaseNotes": null,
+      "installability": "metadata-only",
+      "selectedForKinetiq": false,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
       "key": "synthetiq-manga:mangaberri",
       "id": "mangaberri",
       "name": "MangaBerri",
@@ -3755,6 +3776,27 @@
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
       "upstreamSHA256": "91f4f06195b171c232eef84d44d4d1502133c60d036a2f91482835a30497a12d",
+      "packageURL": null,
+      "releaseNotes": null,
+      "installability": "metadata-only",
+      "selectedForKinetiq": false,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
+      "key": "synthetiq-manga:sushiscan",
+      "id": "sushiscan",
+      "name": "SushiScan",
+      "version": "0.1.0",
+      "contentType": "pageImages",
+      "status": "active",
+      "releaseTrack": "beta",
+      "format": "synthetiq-manga-js",
+      "upstream": "Synthetiq-HQ/synthetiq-manga-sources",
+      "upstreamIndex": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/index.json",
+      "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/sushiscan/manifest.json",
+      "standaloneURL": null,
+      "upstreamMinAppVersion": null,
+      "upstreamSHA256": "e01c660399ff15639c471dd40464387d113677ea73691eca554d9975a891c73c",
       "packageURL": null,
       "releaseNotes": null,
       "installability": "metadata-only",
@@ -4245,5 +4287,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "9e7fd3ff9b862de035c2bfbb2c32d316196483d1359066ea2679d4a12d0c7104"
+  "sourceSnapshotSHA256": "71b1b5d88ec0e57abc797780d8fcc32f998c82cf079ad55de271246d33d3f5aa"
 }
