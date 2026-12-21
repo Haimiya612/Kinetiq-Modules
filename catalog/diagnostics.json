@@ -626,6 +626,174 @@
       "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
     },
     {
+      "key": "synthetiq-player:attack-on-titan-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:asura-scans-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:ichi-the-witch-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:blue-lock-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:one-punch-man-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:kingdom-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangadex-es-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:demonicscans-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangaread-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:aquamanga-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangasushi-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:manhuaplus-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:dynasty-scans-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:readmanga-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:oriyami-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mgeko-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangafreak-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangamikan-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangatown-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangacherri-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangapill-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:aniverse-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangaberri-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangak-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangade-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:manhuabuddy-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangadoom-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:fanfox-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:webtoons-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangahere-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:sushiscan-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:lnori-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:wikisource-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:wikibooks-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:novelcool-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:readnovelfull-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:scp-wiki-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:internet-archive-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:grabber-zone-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:internet-archive-text-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:mangaworld-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:yskcomics-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
       "key": "synthetiq-player-testing:weebcentral-v2",
       "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
     },
