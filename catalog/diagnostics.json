@@ -547,8 +547,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:world-tv-live-v1",
-          "version": "0.1.0-beta.3",
-          "sha256": "1b8d610d473c789e6f145fe8c949d738b27d41f20a4bbb69b3b5a7d221ce4afa",
+          "version": "0.1.0-beta.5",
+          "sha256": "67e3628ebe4ed0e6dc3f32ad6d713679618b496b7b9774df4deabb577417f179",
           "identityMatches": true
         },
         {
