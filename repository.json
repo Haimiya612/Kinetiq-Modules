@@ -111,9 +111,9 @@
       "moduleIdentity": "SP-VID-047-ANIME-SAMA",
       "moduleIdentityNumber": 47,
       "contentType": "video",
-      "version": "1.1.2",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime-sama-v1-v1.1.2/Anime-Sama-1.1.2.zip",
-      "sha256": "c6f6c913e0fd015dddbb7291c695c4942fe1bb05fe90ff699b502e2ee10b675e",
+      "version": "1.1.3",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime-sama-v1-v1.1.3/Anime-Sama-1.1.3.zip",
+      "sha256": "d57aeb73033421b898840884c0cf25ea35d47cecde649203f0decebacb09098e",
       "presentation": {
         "category": "Anime",
         "purpose": "French Anime",
@@ -122,6 +122,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.3: Works again. The site moved to anime-sama.tv and changed how it loads episodes; the module now follows both. Adds Uqload as a backup server. Test: 40/40 random episodes (VOSTFR and VF) play.",
         "1.1.2: Fixed double-audio playback reports (an extra song under the episode; audio continuing after pause on some titles) - the module now returns exactly one validated route per play so the app cannot start a second concurrent stream over the first; Sibnet MP4 stays primary with ansembed HLS as the per-episode fallback.",
         "1.1.2: Certified before release: S2 runtime quick certification PASS with zero failure codes; release gate all-passed with 3/3 streams on first attempt."
       ]
@@ -133,7 +134,7 @@
       "moduleIdentityNumber": 101,
       "contentType": "video",
       "version": "1.0.0-beta.10",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime4up-site-v1-v1.0.0-beta.10/Anime4up-1.0.0-beta.10.zip",
+      "packageUrl": "https://raw.githubusercontent.com/kas021/Module-Testing-PL/main/modules/Anime4up-1.0.0-beta.10.zip",
       "sha256": "3a28b4175a7030105490930820720fde63f9a49fffe1013cbc51d33c74668a2c",
       "presentation": {
         "category": "Anime",
@@ -146,7 +147,7 @@
         ],
         "recommended": false
       },
-      "publishedAtMs": 1784986932868,
+      "publishedAtMs": 1791569150814,
       "changelog": [
         "1.0.0-beta.10: Fixes episodes that ended with no playable servers. The module read JSON responses through text(), and the app runtime returns an EMPTY text() for JSON (the parsed value is only exposed through json()) - so every Share4Max mirror list was lost, and only the HTML-based hosts could ever play. JSON is now read through json(); the Share4Max payload parser also accepts both payload shapes, and its phase is bounded to 9s so it cannot spend the whole episode budget.",
         "1.0.0-beta.10: Identity assigned SP-VID-101-ANIME4UP (number 101; 100 belongs to Synthetiq-One in the video range - the signed pipeline rejects duplicates). Community module, first catalogue release.",
@@ -210,9 +211,9 @@
       "moduleIdentity": "SP-VID-061-ANIMEUNITY",
       "moduleIdentityNumber": 61,
       "contentType": "video",
-      "version": "1.1.0-beta.3",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeunity-v1-v1.1.0-beta.3/AnimeUnity-1.1.0-beta.3.zip",
-      "sha256": "044a8ae5854a7914161dfa2e87347d3033008c1d3edd06c9fc5f3380f35f2973",
+      "version": "1.1.0-beta.4",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeunity-v1-v1.1.0-beta.4/AnimeUnity-1.1.0-beta.4.zip",
+      "sha256": "e53740c9caa694db37e11ce8ff6e7f6a2cd7fb9cf9fb04ec3a4f01d285baedfc",
       "presentation": {
         "category": "Anime",
         "purpose": "Italian Anime",
@@ -221,12 +222,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.0-beta.4: Works again. The site moved to animeunity.cv and was rebuilt. Italian sub and dub are now together on one card, and old saved episodes still open. Test: 37/40 random episodes play; the other 3 are not on the site.",
         "1.1.0-beta.3: Updates the source address and preserves HLS master streams when separate audio or subtitle tracks are present. Owner-approved live phone test release: runtime and sampled media checks passed; the simulator test timed out and phone playback remains to be verified.",
         "1.0.7: Fixed title resolution on Home / In Evidenza hero carousel (fixed undefined [ITA SUB] title display bug)",
         "1.0.6: Keeps Italian SUB and genuine Italian DUB routes separate per title and never substitutes SUB for unavailable DUB",
         "1.0.6: Improves exact title, season and media-type matching and treats unreleased or missing titles as unavailable",
-        "1.0.5: Rebuilt VixCloud adaptive HLS playlist resolution using the current player parameters and verified media segments",
-        "1.0.4: Stateless title query resolution for robust cross-session Italian DUB and SUB companion switching"
+        "1.0.5: Rebuilt VixCloud adaptive HLS playlist resolution using the current player parameters and verified media segments"
       ]
     },
     {
@@ -704,6 +705,26 @@
       ]
     },
     {
+      "moduleId": "myflixer-v1",
+      "moduleFamilyId": "myflixer_v1",
+      "moduleIdentity": "SP-VID-102-MYFLIXER",
+      "moduleIdentityNumber": 102,
+      "contentType": "video",
+      "version": "0.1.0",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-myflixer-v1-v0.1.0/MyFlixer-0.1.0.zip",
+      "sha256": "7937d4e673131943707d84deef9a17b5c72ddc5797fb6ae4019d61970ee55255",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "language": "English",
+        "recommended": false
+      },
+      "publishedAtMs": 1784986932868,
+      "changelog": [
+        "0.1.0: New films and series source with English subtitles on most titles. Usually starts in 2-3 seconds, 480p to 1080p depending on the title. Test: 14/16 well-known titles and 8/8 random picks play. Not every title is available (for example The Office)."
+      ]
+    },
+    {
       "moduleId": "onepace-v3",
       "moduleFamilyId": "onepace-v3",
       "moduleIdentity": "SP-VID-033-ONEPACE",
@@ -726,6 +747,26 @@
         "3.0.5: Owner-approved promotion of 3.0.4-beta.1; playback code unchanged. Version advances past beta numbering for updater compatibility.",
         "CC routes are English Dub with Closed Captions, never a Japanese Sub fallback. Refresh expired list metadata and support parsed JSON responses.",
         "42/42 sampled quality routes decoded; 16/16 independent seek probes passed. Reported iPhone repeated-seek crash remains unresolved; native simulator build timed out before tests. See docs/ONE_PACE_3_0_5_QA.md."
+      ]
+    },
+    {
+      "moduleId": "onlyflix-v1",
+      "moduleFamilyId": "onlyflix_v1",
+      "moduleIdentity": "SP-VID-089-ONLYFLIX",
+      "moduleIdentityNumber": 89,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-onlyflix-v1-v0.1.0-beta.1/OnlyFlix-0.1.0-beta.1.zip",
+      "sha256": "0e5a104492ed7b2a4a9a22f676e89c41d55d92ade32fa18c17e1ceb60dfe3315",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV",
+        "language": "Original audio",
+        "recommended": false
+      },
+      "publishedAtMs": 1784986932868,
+      "changelog": [
+        "0.1.0-beta.1: New films and series source. Films are mostly 1080p and series mostly 720p. English subtitles on some films, few on series. Test: 62 of 64 titles the site carries played first time. Known limits: some episodes have no copy on the site, and its Pulp Fiction copy stops at 65 minutes."
       ]
     },
     {
@@ -985,9 +1026,9 @@
       "moduleIdentity": "SP-VID-026-TOONTALES",
       "moduleIdentityNumber": 26,
       "contentType": "video",
-      "version": "3.0.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-toontales-v1-v3.0.1/ToonTales-3.0.1.zip",
-      "sha256": "2d9ef1b1c6795c2e4b0bb78c73a863adc6cee21ffca1b373b1d40925f95f86a0",
+      "version": "4.0.0-beta.1",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-toontales-v1-v4.0.0-beta.1/ToonTales-4.0.0-beta.1.zip",
+      "sha256": "9ba994d25cddefe7d706b89a7660ff8d16484d602f036546db0bb7c48bd4301a",
       "presentation": {
         "category": "Specialist",
         "purpose": "Cartoons",
@@ -996,6 +1037,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "4.0.0-beta.1: Works again after the site was redesigned. Now lists full shows and characters (for example Tom and Jerry with 161 episodes) as well as single cartoons. Cartoons saved before this update still open. Test: 42/42 random cartoons play.",
         "3.0.1: Owner-approved public release — fixed instant failures on strict HTTP clients (bodyless GET requests no longer carry an empty-string body); catalogue + real MP4 playback verified through the app runtime.",
         "Bundle 80 certified release"
       ]
@@ -1049,9 +1091,9 @@
       "moduleIdentity": "SP-VID-048-XSTREAM",
       "moduleIdentityNumber": 48,
       "contentType": "video",
-      "version": "1.3.5-beta.5",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.5/X-Stream-1.3.5-beta.5.zip",
-      "sha256": "53a009cfc89159d5f3050ff2a340ff8811a7a1cc8f5b499fcf3d57f3bcfd60d9",
+      "version": "1.3.5-beta.6",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.6/X-Stream-1.3.5-beta.6.zip",
+      "sha256": "41b6559930af5aa22c48cf5dcabea91b0fa13dfd6c4a37af8baa81cea9e71782",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -1060,12 +1102,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.3.5-beta.6: Fixes videos never starting. The module found the video but could not hand it to the app, so every title timed out after 60 seconds. Test in the app's own engine: 8/8 titles start in about 5-11 seconds (0/4 before).",
         "1.3.5-beta.5: English subtitles now come from the source itself instead of a shared daily-limited service (test evenings: 8/28 -> 26/28 titles with working English subtitles). Dead servers removed, backup asked in parallel so slow starts are shorter (90th percentile 20.9 s -> 10.3 s), wrong-episode streams rejected, exact titles first in search. Keeps the 1080p cap from beta.4. 28/28 test titles play.",
         "1.3.5-beta.4: Fixes lag on films, including downloaded ones. Videos now start at 1080p instead of 4K. 4K (H.264 High 5.1, about 17-21 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download. The \"Auto\" option, which downloads as 4K, is also removed when 4K is offered. 1080p, 720p and 480p stay in the menu.",
         "1.3.5-beta.4: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, and the module tester scored 100%. The release gate's one miss (Bleach) is the same on beta.2.",
         "1.3.5-beta.2: Fixed a V9 app bug where the built-in Movy backup replaced X-Stream's own search and episode handlers. The backup is now fully isolated and uses the fixed Movy 0.1.0-beta.5 subtitle logic.",
-        "1.3.5-beta.2: Tested on the V9 app runtime: 15/15 sample videos loaded and 14/15 had working English subtitles. Some English subtitles come from a third-party service with a shared daily limit and can be missing late in the day (UTC).",
-        "1.3.5-beta.1: Playback reliability — the provider's own servers now fail on most titles, so when they return nothing playable the module falls back to an isolated backup resolver (movie and series episodes by TMDB id). The backup carries original audio only and is never used for Dub."
+        "1.3.5-beta.2: Tested on the V9 app runtime: 15/15 sample videos loaded and 14/15 had working English subtitles. Some English subtitles come from a third-party service with a shared daily limit and can be missing late in the day (UTC)."
       ]
     },
     {
