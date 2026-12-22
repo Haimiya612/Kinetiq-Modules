@@ -618,10 +618,6 @@
       "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
     },
     {
-      "key": "synthetiq-player:mgread-v1",
-      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
-    },
-    {
       "key": "synthetiq-player:colorizedmanga-v1",
       "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
     },
@@ -791,6 +787,42 @@
     },
     {
       "key": "synthetiq-player:yskcomics-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:onepiece-manga-online-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:sakamoto-days-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:chikari-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:comicfury-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:anime-sama-scans-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:inkora-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:haikyuu-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:beginning-after-the-end-v1",
+      "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
+    },
+    {
+      "key": "synthetiq-player:poseidon-scans-v1",
       "reason": "Unsupported content type or invalid version, identity, URL or SHA-256"
     },
     {
