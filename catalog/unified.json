@@ -3135,7 +3135,7 @@
       "key": "synthetiq-manga:mangafire-v2",
       "id": "mangafire-v2",
       "name": "MangaFire",
-      "version": "2.1.1",
+      "version": "2.2.0",
       "contentType": "pageImages",
       "status": "active",
       "releaseTrack": "stable",
@@ -3145,7 +3145,7 @@
       "manifestURL": "https://raw.githubusercontent.com/Synthetiq-HQ/synthetiq-manga-sources/main/modules/mangafire/manifest.json",
       "standaloneURL": null,
       "upstreamMinAppVersion": null,
-      "upstreamSHA256": "a5413d3a29ae8a9022beaf6f89397ab3e8b30e3125538b92925a18a2d3e3cee9",
+      "upstreamSHA256": "458f256dfb2dbab8849b1c525388ed1a8cb021ec3989e26b93e186ae0669d7d4",
       "packageURL": null,
       "releaseNotes": null,
       "installability": "metadata-only",
@@ -6156,5 +6156,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "cd405dca81699a58faf5f6ad68f777e06e03620e604f56541ad6e717a0a0e9c8"
+  "sourceSnapshotSHA256": "b122662d722c55c4ccd1f8934c3adc145ac26d36c0d6534be99840f555ece34e"
 }
