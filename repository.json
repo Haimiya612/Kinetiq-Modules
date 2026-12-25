@@ -36,9 +36,9 @@
       "moduleIdentity": "SP-VID-053-AN1ME",
       "moduleIdentityNumber": 53,
       "contentType": "video",
-      "version": "1.1.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-an1me-v1-v1.1.1/An1me-1.1.1.zip",
-      "sha256": "456c6110f16b3e6c3224131f024150d6a5f5444a97481e7fc1be782ba32c06ad",
+      "version": "1.1.2",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-an1me-v1-v1.1.2/An1me-1.1.2.zip",
+      "sha256": "769b3953ce58bb5044b7fb9d3af20414132ac31cbeae83d7c8538ef9703ec2c8",
       "presentation": {
         "category": "Anime",
         "purpose": "Greek Anime",
@@ -47,6 +47,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.2: Episodes play again instead of a short placeholder clip. Films now open, and very long shows load their full episode list.",
         "1.1.1: Owner-approved public promotion of 1.1.0-beta.4; playback JavaScript unchanged.",
         "Declare title audio availability so Sub-only titles such as Death Note do not offer unavailable Dub; preserve available server alternatives.",
         "Standalone startup probes decoded 9/10 attempted audio modes across 8/10 selected titles.",
@@ -111,9 +112,9 @@
       "moduleIdentity": "SP-VID-047-ANIME-SAMA",
       "moduleIdentityNumber": 47,
       "contentType": "video",
-      "version": "1.1.3",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime-sama-v1-v1.1.3/Anime-Sama-1.1.3.zip",
-      "sha256": "d57aeb73033421b898840884c0cf25ea35d47cecde649203f0decebacb09098e",
+      "version": "1.1.4",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-anime-sama-v1-v1.1.4/Anime-Sama-1.1.4.zip",
+      "sha256": "7d9145d58f86b3d3db42252eee2be8d9df381068e8f74834f1ccccd69f4ef45a",
       "presentation": {
         "category": "Anime",
         "purpose": "French Anime",
@@ -122,6 +123,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.4: Searches typed with a curly apostrophe now find results.",
         "1.1.3: Works again. The site moved to anime-sama.tv and changed how it loads episodes; the module now follows both. Adds Uqload as a backup server. Test: 40/40 random episodes (VOSTFR and VF) play.",
         "1.1.2: Fixed double-audio playback reports (an extra song under the episode; audio continuing after pause on some titles) - the module now returns exactly one validated route per play so the app cannot start a second concurrent stream over the first; Sibnet MP4 stays primary with ansembed HLS as the per-episode fallback.",
         "1.1.2: Certified before release: S2 runtime quick certification PASS with zero failure codes; release gate all-passed with 3/3 streams on first attempt."
@@ -236,9 +238,9 @@
       "moduleIdentity": "SP-VID-289-ANIMEWORLD",
       "moduleIdentityNumber": 289,
       "contentType": "video",
-      "version": "1.0.0-beta.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeworld-v1-v1.0.0-beta.1/AnimeWorld-1.0.0-beta.1.zip",
-      "sha256": "f3127253ac5e1060b98b683d50142806ff6479afbf51380d03cd53e0afd667c8",
+      "version": "1.0.0-beta.2",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeworld-v1-v1.0.0-beta.2/AnimeWorld-1.0.0-beta.2.zip",
+      "sha256": "f61fe9dd7a6f2b043ccf800e5159043fa0dd4dd829e4fcc96d89520e84ceffc2",
       "presentation": {
         "category": "Anime",
         "purpose": "Italian Anime",
@@ -247,6 +249,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.0.0-beta.2: Double episodes now line up, so Naruto Shippuden and Bleach open the right episode. Season 2 searches work and missing posters are back.",
         "1.0.0-beta.1: New Italian anime source. SUB ITA (Japanese audio, Italian subtitles) and ITA (Italian dub) are combined into one series and never substituted for each other. English titles are searchable (e.g. Attack on Titan finds L'attacco dei Giganti).",
         "1.0.0-beta.1: Tested on the V9 app runtime: 42/42 sampled sub and dub episodes across 11 series played; spoken language matched the label; 2-minute in-player playback and a full episode download passed."
       ]
@@ -558,9 +561,9 @@
       "moduleIdentity": "SP-VID-038-KICKASSANIME",
       "moduleIdentityNumber": 38,
       "contentType": "video",
-      "version": "4.2.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-kickassanime-v3-v4.2.1/KickAssAnime-4.2.1.zip",
-      "sha256": "16929b9eb8f6308f39aaede69abc81fec095aa9a2192a2d09ae47faf742bd6e2",
+      "version": "4.2.2",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-kickassanime-v3-v4.2.2/KickAssAnime-4.2.2.zip",
+      "sha256": "775a79e1d551ea61dd51ce94c852532fe858065f23f50187a4e724fa39202e52",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -569,12 +572,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "4.2.2: Plays shows whose sound has no language label, such as Solo Leveling and Mashle.",
         "4.2.1: Search works again. The site moved from kaa.lt to kaa.al, and the old address's redirect turned search into a failed request, so every search came back empty. Tested: 6/10 random plays (the misses are dubs the site doesn't have and a title it doesn't carry; 4.2.0 is 0/4 now), app runtime pass.",
         "4.2.0: Search now finds titles the way users type them - generated punctuation variants (colon at any word boundary, 'dr.' forms, year parentheses, tail-tokens fallback) plus merged results take the natural-query hit rate to 24/24 (was 22/24) and a season-qualified hard set from 2/8 to 8/8. Season/part variants of a show are grouped and ordered (base, Cour/Part, Season 2, 3..., then specials/OVAs/movies) with release years on cards. The home now serves 6 rows (adds Recently Added, Popular Shows and Coming Soon) in one parallel fan-out. Module icon added.",
         "4.1.0: Correct provider subtitle language labels, including wrapped metadata; unknown tracks are no longer labelled English",
         "4.1.0: Expose usable server alternatives with matching captions and headers; preserve audio-safe Auto quality",
-        "4.1.0: Bounded primary recovery and alternate episode-page fallback; 25/30 sampled titles passed media probes, known unavailable titles documented",
-        "4.0.3: Official KickAssAnime (kaa.lt) English sub/dub catalogue"
+        "4.1.0: Bounded primary recovery and alternate episode-page fallback; 25/30 sampled titles passed media probes, known unavailable titles documented"
       ]
     },
     {
@@ -583,9 +586,9 @@
       "moduleIdentity": "SP-VID-062-MEGAKINO",
       "moduleIdentityNumber": 62,
       "contentType": "video",
-      "version": "1.1.6-beta.5",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.5/MegaKino-1.1.6-beta.5.zip",
-      "sha256": "83780f9f77331a73cd7ca283a9922f1488b359273142e6344a6cc972fb1267a1",
+      "version": "1.1.6-beta.6",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.6/MegaKino-1.1.6-beta.6.zip",
+      "sha256": "1c0e687303dc6327257456984f3d053bdbc29de9edb8ab2d5a55cede4070b4fb",
       "presentation": {
         "category": "Movies",
         "purpose": "German Movies & Series",
@@ -595,12 +598,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.6-beta.6: Fixes films playing without sound. The fixed 1080p, 720p and 480p choices were picture only, so only Auto is offered when sound is separate. Search now puts the closest title first.",
         "1.1.6-beta.5: Fixes films not starting in the TV app. The TV asks for Sub first, and MegaKino only has German dub, so nothing played. It now gives the German video, marked as Dub.",
         "1.1.6-beta.4: Works again after the site moved address (search and playback were broken for everyone). Follows future site moves, tries video hosts at the same time, and skips hosts that send a broken file. Test: 11/12 titles play (0/12 before).",
         "1.1.6-beta.3: Fixes search and playback after the site moved to megakino30; the module now follows future domain moves automatically. German dub played on 6 of 6 test titles.",
         "1.1.6-beta.2: The source moved again (megakino28). The resolver now follows longer redirect chains and probes the next numbered hosts, so further moves are followed automatically. German dub is still never returned for a Sub request.",
-        "1.1.6-beta.2: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 16/20, up from 0/20. Exact-byte Flutter runtime passed.",
-        "1.1.5: Fixed the module not working — the source moved to a new address again and the module kept calling the old one, which broke the source's login handshake. Search came back empty and nothing played. The module now asks the source where it lives and follows its own redirect on start, so the next move is followed automatically."
+        "1.1.6-beta.2: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 16/20, up from 0/20. Exact-byte Flutter runtime passed."
       ]
     },
     {
@@ -685,9 +688,9 @@
       "moduleIdentity": "SP-VID-071-MUGIWARA",
       "moduleIdentityNumber": 71,
       "contentType": "video",
-      "version": "1.1.0-beta.5",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mugiwara-v1-v1.1.0-beta.5/Mugiwara-1.1.0-beta.5.zip",
-      "sha256": "be79e89310c221091d52c7cc7aaf15ba5aeda2a7b87a74fe9ea66d45901be857",
+      "version": "1.1.0-beta.6",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-mugiwara-v1-v1.1.0-beta.6/Mugiwara-1.1.0-beta.6.zip",
+      "sha256": "31942436780fa130c772cad0db242ae15c51bb7090656bf4d4794a500781cc6c",
       "presentation": {
         "category": "Anime",
         "purpose": "French Anime",
@@ -696,12 +699,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.0-beta.6: Search works again. Repeated filler-free copies of episodes are removed where they are true duplicates.",
         "1.1.0-beta.5: Playback fixed — Sibnet links are now resolved to the final signed video URL on every platform, so episodes that previously spun and never loaded now play.",
         "1.1.0-beta.5: One Piece expanded to its full 1,200+ episode list (was capped at 61), including arcs, specials and alternate cuts.",
         "1.1.0-beta.5: Home banners and poster artwork fixed — featured images no longer fail to load.",
         "1.1.0-beta.5: Special A seasons and film titles now resolve correctly.",
-        "1.1.0-beta.5: Home feed rebuilt on the full catalogue (1,200+ titles) with endless paging.",
-        "1.1.0-beta.5: Every offered server is verified (real video bytes) before it is shown; dead mirrors are skipped instantly."
+        "1.1.0-beta.5: Home feed rebuilt on the full catalogue (1,200+ titles) with endless paging."
       ]
     },
     {
@@ -865,9 +868,9 @@
       "moduleIdentity": "SP-VID-055-SHAHIID",
       "moduleIdentityNumber": 55,
       "contentType": "video",
-      "version": "2.1.3-beta.4",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-shahiid-v1-v2.1.3-beta.4/Shahiid-2.1.3-beta.4.zip",
-      "sha256": "c63eaeb7e0b76364cf4c8d102840115ede3437074592a826a7543b41c625879e",
+      "version": "2.1.3-beta.5",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-shahiid-v1-v2.1.3-beta.5/Shahiid-2.1.3-beta.5.zip",
+      "sha256": "2dee06ee1a2b0a13620dbae19f608b014da08cb123dbe12a0109599c70a2b948",
       "presentation": {
         "category": "Anime",
         "purpose": "Arabic Anime",
@@ -876,12 +879,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "2.1.3-beta.5: Long episode lists are no longer cut short, search puts the closest title first and titles display correctly.",
         "2.1.3-beta.4: Fixes playback by adding a VOE route when the other mirrors give no usable video. Played on 6 of 6 test titles.",
         "2.1.3-beta.3: Ranks exact Naruto and One Piece search matches ahead of related series, specials and arcs. Existing playback and language handling are unchanged. Source availability varies; owner phone acceptance is pending.",
         "2.1.2: Long series now enumerate to the end of a season (direct page walk, batched, up to ~1240 episodes with a 12s budget) instead of stopping at 500 - One Piece went from 530 to 860 reachable episodes in 13.3s, and the tail episode (1180) plays.",
         "2.1.2: Film/landing entries that live under /seasons/ but carry no player now return an empty list with a log line instead of throwing, so they no longer surface as a broken screen.",
-        "2.1.2: Search ranks single specials, films and OVA reels below real seasons, so searching a long show no longer opens a one-episode special first.",
-        "2.1.2: Release gate ALL_PASSED (Package/Home/Search/Details/Streams 3/3); house tester PASS 28 / FAIL 0. Arabic sub/dub isolation and the player chain are unchanged."
+        "2.1.2: Search ranks single specials, films and OVA reels below real seasons, so searching a long show no longer opens a one-episode special first."
       ]
     },
     {
@@ -919,9 +922,9 @@
       "moduleIdentity": "SP-VID-065-STREAMINGUNITY",
       "moduleIdentityNumber": 65,
       "contentType": "video",
-      "version": "1.0.5-beta.4",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-streamingunity-v1-v1.0.5-beta.4/StreamingUnity-1.0.5-beta.4.zip",
-      "sha256": "08003bd8e9c6847a154a93b325ba50fbb096a289c13a18c352daa807091170e2",
+      "version": "1.0.5-beta.5",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-streamingunity-v1-v1.0.5-beta.5/StreamingUnity-1.0.5-beta.5.zip",
+      "sha256": "5005daf4f1a0ca9a377451dc2fb3712dc2523c4cc106e9d52b70ac59a47c4e4c",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "StreamingUnity Movies & TV",
@@ -930,12 +933,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.0.5-beta.5: Italian films and series with untagged Italian sound now play. Titles are in Italian and exact matches come first.",
         "1.0.5-beta.4: Subtitles now load. Tracks are delivered as real WebVTT files instead of playlists the player could not read (0 of 100 test tracks loaded before, 100 of 100 now).",
         "1.0.5-beta.3: The site and its old player host are blocked or offline. Search, details, episodes and Home now use a TMDB catalogue; playback uses the VixSrc player and only returns streams with an Italian audio track, labelled Dub (never shown as Sub).",
         "1.0.5-beta.3: 20-title test (12 films + first episode of 8 series; playlist and first media segment must load): 20/20, up from 0/20. Exact-byte Flutter runtime passed for a film and a series. Links saved from the old site may not resolve.",
         "1.0.4: Fixed episode routing by using the current title ID plus episode ID iframe endpoint",
-        "1.0.4: Prevented unrelated Gravitas Ventures or Paramount media from being returned for One Piece episodes",
-        "1.0.4: Verified distinct episode 1 and episode 2 HLS routes for SUB and DUB"
+        "1.0.4: Prevented unrelated Gravitas Ventures or Paramount media from being returned for One Piece episodes"
       ]
     },
     {
