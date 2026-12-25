@@ -468,7 +468,7 @@
       "key": "synthetiq-player:megakino-v1",
       "id": "megakino-v1",
       "name": "MegaKino (Deutsch)",
-      "version": "1.1.6-beta.4",
+      "version": "1.1.6-beta.5",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -478,9 +478,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "7d268003bc4c4344a9020192e87f7a2db2881134738c11bdf780a8cb73cc90d9",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.4/MegaKino-1.1.6-beta.4.zip",
-      "releaseNotes": "1.1.6-beta.4: Works again after the site moved address (search and playback were broken for everyone). Follows future site moves, tries video hosts at the same time, and skips hosts that send a broken file. Test: 11/12 titles play (0/12 before).",
+      "upstreamSHA256": "83780f9f77331a73cd7ca283a9922f1488b359273142e6344a6cc972fb1267a1",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.5/MegaKino-1.1.6-beta.5.zip",
+      "releaseNotes": "1.1.6-beta.5: Fixes films not starting in the TV app. The TV asks for Sub first, and MegaKino only has German dub, so nothing played. It now gives the German video, marked as Dub.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -6156,5 +6156,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "e4d1647b50aa21b5e8ce34a0370fccd415e72deff326d3f2caf858a5c7cfc5e8"
+  "sourceSnapshotSHA256": "cd405dca81699a58faf5f6ad68f777e06e03620e604f56541ad6e717a0a0e9c8"
 }
