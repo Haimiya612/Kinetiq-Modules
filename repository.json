@@ -36,9 +36,9 @@
       "moduleIdentity": "SP-VID-053-AN1ME",
       "moduleIdentityNumber": 53,
       "contentType": "video",
-      "version": "1.1.2",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-an1me-v1-v1.1.2/An1me-1.1.2.zip",
-      "sha256": "769b3953ce58bb5044b7fb9d3af20414132ac31cbeae83d7c8538ef9703ec2c8",
+      "version": "1.1.3",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-an1me-v1-v1.1.3/An1me-1.1.3.zip",
+      "sha256": "dbe007269f4b7d3ae5a7ed408b7d2962b6b696148fedf3db7121fa0950d5d37a",
       "presentation": {
         "category": "Anime",
         "purpose": "Greek Anime",
@@ -47,6 +47,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.3: Sub and Dub are only offered on episodes that really have them. Episode lists load with fewer requests.",
         "1.1.2: Episodes play again instead of a short placeholder clip. Films now open, and very long shows load their full episode list.",
         "1.1.1: Owner-approved public promotion of 1.1.0-beta.4; playback JavaScript unchanged.",
         "Declare title audio availability so Sub-only titles such as Death Note do not offer unavailable Dub; preserve available server alternatives.",
@@ -213,9 +214,9 @@
       "moduleIdentity": "SP-VID-061-ANIMEUNITY",
       "moduleIdentityNumber": 61,
       "contentType": "video",
-      "version": "1.1.0-beta.4",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeunity-v1-v1.1.0-beta.4/AnimeUnity-1.1.0-beta.4.zip",
-      "sha256": "e53740c9caa694db37e11ce8ff6e7f6a2cd7fb9cf9fb04ec3a4f01d285baedfc",
+      "version": "1.1.0-beta.5",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeunity-v1-v1.1.0-beta.5/AnimeUnity-1.1.0-beta.5.zip",
+      "sha256": "900930f51f842e7e7b7cd64d328010296753099941bc3c42b68c1095605d37b8",
       "presentation": {
         "category": "Anime",
         "purpose": "Italian Anime",
@@ -224,12 +225,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.1.0-beta.5: Recently added no longer lists shows without episodes, and Season 2 searches put the right season first.",
         "1.1.0-beta.4: Works again. The site moved to animeunity.cv and was rebuilt. Italian sub and dub are now together on one card, and old saved episodes still open. Test: 37/40 random episodes play; the other 3 are not on the site.",
         "1.1.0-beta.3: Updates the source address and preserves HLS master streams when separate audio or subtitle tracks are present. Owner-approved live phone test release: runtime and sampled media checks passed; the simulator test timed out and phone playback remains to be verified.",
         "1.0.7: Fixed title resolution on Home / In Evidenza hero carousel (fixed undefined [ITA SUB] title display bug)",
         "1.0.6: Keeps Italian SUB and genuine Italian DUB routes separate per title and never substitutes SUB for unavailable DUB",
-        "1.0.6: Improves exact title, season and media-type matching and treats unreleased or missing titles as unavailable",
-        "1.0.5: Rebuilt VixCloud adaptive HLS playlist resolution using the current player parameters and verified media segments"
+        "1.0.6: Improves exact title, season and media-type matching and treats unreleased or missing titles as unavailable"
       ]
     },
     {
@@ -436,9 +437,9 @@
       "moduleIdentity": "SP-VID-035-DRAMAFUN",
       "moduleIdentityNumber": 35,
       "contentType": "video",
-      "version": "4.0.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-dramafun-v3-v4.0.1/DramaFun-4.0.1.zip",
-      "sha256": "b66d9cfb3f3f5dc53d273c64cf23ba006c8ee9d8ad40342ea6427fba6d825fa9",
+      "version": "4.0.2",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-dramafun-v3-v4.0.2/DramaFun-4.0.2.zip",
+      "sha256": "0b9b6a26004a259ce58a39664beef98d1fe2264c9475fd12acd36ed26cc9f006",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Spanish Drama",
@@ -447,6 +448,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "4.0.2: Season entries open at their own season, the exact title comes first in search and home shows one card per show.",
         "4.0.1: Owner-approved promotion of beta.6 with byte-identical playback JavaScript; featured/paginated browsing, fresh checked providers and source quality metadata.",
         "4.0.1: Repairs JSON and HTML caption-track parsing; source-provided tracks only, never invented translations.",
         "4.0.1: 29/30 resolved, 28/30 short host decodes; two failures remain. No external captions in the sample. App-side quality loss after switching and native sound remain unresolved. See docs/DRAMAFUN_4_0_1_RELEASE.md."
@@ -977,9 +979,9 @@
       "moduleIdentity": "SP-VID-074-SYNTHETIQ-ANIME",
       "moduleIdentityNumber": 74,
       "contentType": "video",
-      "version": "1.0.5-beta.11",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.11/Synthetiq-Anime-1.0.5-beta.11.zip",
-      "sha256": "e3b05fc13f9e2f3165e7f27ada057435ba90b8b18a7cce19d10ec41f5d88cfb1",
+      "version": "1.0.5-beta.12",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.12/Synthetiq-Anime-1.0.5-beta.12.zip",
+      "sha256": "4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -993,12 +995,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.0.5-beta.12: The backup video route is faster on phones.",
         "1.0.5-beta.11: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan) and waits 60 s before retrying AniList after a 429. Playback unchanged. Tester 100%; app runtime pass.",
         "1.0.5-beta.10: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri) first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.5-beta.9: Adds AniGo import metadata (an anigo block in module.json). Playback now changes for Synthetiq Player too: a validated AniKage backup route is used as soon as it is ready instead of waiting out a stalled Vidhawk request (up to about 6 s), a Vidhawk route that answers first still wins, and an episode with no source fails fast instead of waiting out the fallback. Search, catalogue and subtitles are unchanged. Owner-requested live-test release with limited testing.",
         "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending.",
-        "1.0.5-beta.4: Quality labels now report the real verified resolution. A single-height stream shows its actual height (e.g. 720p) instead of a bare \"Auto\", and the duplicate quality rows are gone. Fixes the report that the quality menu had no real options. Streaming and subtitle handling unchanged; captions appear only when the source actually serves a subtitle track.\n",
-        "1.0.5-beta.3: Search now groups every season of a show together, in order - searching a show name returns Season 1, 2, 3... (then movies/OVAs/specials) instead of a shuffled list, and result cards now show release years. Fixes the report that users had to type the show name with its season to reach the other seasons."
+        "1.0.5-beta.4: Quality labels now report the real verified resolution. A single-height stream shows its actual height (e.g. 720p) instead of a bare \"Auto\", and the duplicate quality rows are gone. Fixes the report that the quality menu had no real options. Streaming and subtitle handling unchanged; captions appear only when the source actually serves a subtitle track.\n"
       ]
     },
     {
