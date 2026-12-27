@@ -47,7 +47,7 @@
       "repository": "kas021/AROKI-Connectors",
       "format": "aroki-signed-json",
       "entries": 15,
-      "stale": false
+      "stale": true
     },
     {
       "key": "aroki-testing",
