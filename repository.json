@@ -665,9 +665,9 @@
       "moduleIdentity": "SP-VID-076-MOVY",
       "moduleIdentityNumber": 76,
       "contentType": "video",
-      "version": "0.1.0-beta.8",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.8/Movy-0.1.0-beta.8.zip",
-      "sha256": "0b60922159511af488369ada9b03348ea23f6063beece170d5019c749405e009",
+      "version": "0.1.0-beta.9",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-movy-v1-v0.1.0-beta.9/Movy-0.1.0-beta.9.zip",
+      "sha256": "4a151d70da8f22e80d0a71ba7f8b7e8db7db22cacb42b476d536ab2b48a03bef",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -676,12 +676,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "0.1.0-beta.9: When the main source is busy, films come back sooner.",
         "0.1.0-beta.8: Fixes lag on films, including downloaded ones. 4K and \"Auto\" are no longer offered: 4K (H.264 High 5.1, about 17 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download, and \"Auto\" downloaded as 4K. 1080p (default), 720p and 480p stay in the menu.",
         "0.1.0-beta.8: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, the module tester scored 100%, and the release gate is ALL_PASSED.",
         "0.1.0-beta.7: More reliable. Skips wrong-length and wrong-episode streams, starts at 1080p instead of 4K (4K is still in the quality menu) so films stop buffering, retries brief server errors, drops three dead servers and adds a backup source for when the main servers fail. 28 test titles: 27/28 and 28/28 playable (was 26/28 and 27/28).",
         "0.1.0-beta.6: Faster start. A server wave no longer waits for its slowest server: once one original-audio route is verified, the others get 1.5 s to join as backups and playback starts (Inception ~6 s -> ~2 s, Gladiator ~10 s -> ~4 s in testing). Search now puts the most popular exact-title match first (\"The Batman\" opens the 2022 film, not the 2004 series). Qualities and captions unchanged.",
-        "0.1.0-beta.5: Subtitles fixed. Many titles (e.g. Prison Break, Breaking Bad, Dune) showed no subtitles because the first servers asked carry none and real WebVTT files named \".m3u8\" were discarded. Those files are now checked and kept, and when the playing servers have no working English track the next servers are asked for subtitles only (bounded to about 3.5 s). Dead default English tracks are dropped and duplicate languages merged.",
-        "0.1.0-beta.5: Tested on the V9 app runtime: working English subtitles on 20/21 sample titles (was 6/21), every title still plays; timing spot-checked against the spoken audio at 0:25, 10:00 and 20:00."
+        "0.1.0-beta.5: Subtitles fixed. Many titles (e.g. Prison Break, Breaking Bad, Dune) showed no subtitles because the first servers asked carry none and real WebVTT files named \".m3u8\" were discarded. Those files are now checked and kept, and when the playing servers have no working English track the next servers are asked for subtitles only (bounded to about 3.5 s). Dead default English tracks are dropped and duplicate languages merged."
       ]
     },
     {
@@ -715,9 +715,9 @@
       "moduleIdentity": "SP-VID-102-MYFLIXER",
       "moduleIdentityNumber": 102,
       "contentType": "video",
-      "version": "0.1.0",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-myflixer-v1-v0.1.0/MyFlixer-0.1.0.zip",
-      "sha256": "7937d4e673131943707d84deef9a17b5c72ddc5797fb6ae4019d61970ee55255",
+      "version": "0.1.1",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-myflixer-v1-v0.1.1/MyFlixer-0.1.1.zip",
+      "sha256": "3a5d693441659e067e44f8796f44468e385cad6afaec9e9d729f51f903d23a01",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -726,6 +726,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "0.1.1: Opens the right film or series when several share a name, and long series list every season.",
         "0.1.0: New films and series source with English subtitles on most titles. Usually starts in 2-3 seconds, 480p to 1080p depending on the title. Test: 14/16 well-known titles and 8/8 random picks play. Not every title is available (for example The Office)."
       ]
     },
@@ -760,9 +761,9 @@
       "moduleIdentity": "SP-VID-089-ONLYFLIX",
       "moduleIdentityNumber": 89,
       "contentType": "video",
-      "version": "0.1.0-beta.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-onlyflix-v1-v0.1.0-beta.1/OnlyFlix-0.1.0-beta.1.zip",
-      "sha256": "0e5a104492ed7b2a4a9a22f676e89c41d55d92ade32fa18c17e1ceb60dfe3315",
+      "version": "0.1.0-beta.2",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-onlyflix-v1-v0.1.0-beta.2/OnlyFlix-0.1.0-beta.2.zip",
+      "sha256": "664e8f005d14735a3e1ec5e02f1449f0771e569ca3b9eb0cd1700fca8e918500",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -771,6 +772,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "0.1.0-beta.2: Finds more titles, picks sharper copies, refuses cut or wrong films and names the audio language when it is not the original.",
         "0.1.0-beta.1: New films and series source. Films are mostly 1080p and series mostly 720p. English subtitles on some films, few on series. Test: 62 of 64 titles the site carries played first time. Known limits: some episodes have no copy on the site, and its Pulp Fiction copy stops at 65 minutes."
       ]
     },
@@ -1098,9 +1100,9 @@
       "moduleIdentity": "SP-VID-048-XSTREAM",
       "moduleIdentityNumber": 48,
       "contentType": "video",
-      "version": "1.3.5-beta.6",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.6/X-Stream-1.3.5-beta.6.zip",
-      "sha256": "41b6559930af5aa22c48cf5dcabea91b0fa13dfd6c4a37af8baa81cea9e71782",
+      "version": "1.3.5-beta.7",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-xstream-v1-v1.3.5-beta.7/X-Stream-1.3.5-beta.7.zip",
+      "sha256": "ac8c120978e605df1266ac821df47bd1b6f1404370320f5153f6031e6cb2282b",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV",
@@ -1109,12 +1111,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.3.5-beta.7: Films and series start faster. A second source takes over when the first one is busy.",
         "1.3.5-beta.6: Fixes videos never starting. The module found the video but could not hand it to the app, so every title timed out after 60 seconds. Test in the app's own engine: 8/8 titles start in about 5-11 seconds (0/4 before).",
         "1.3.5-beta.5: English subtitles now come from the source itself instead of a shared daily-limited service (test evenings: 8/28 -> 26/28 titles with working English subtitles). Dead servers removed, backup asked in parallel so slow starts are shorter (90th percentile 20.9 s -> 10.3 s), wrong-episode streams rejected, exact titles first in search. Keeps the 1080p cap from beta.4. 28/28 test titles play.",
         "1.3.5-beta.4: Fixes lag on films, including downloaded ones. Videos now start at 1080p instead of 4K. 4K (H.264 High 5.1, about 17-21 Mbps, about 19 GB per film) stuttered on many phones and TV sticks, even from a finished download. The \"Auto\" option, which downloads as 4K, is also removed when 4K is offered. 1080p, 720p and 480p stay in the menu.",
         "1.3.5-beta.4: Tested: 10/10 sample films and series played at 1080p with a middle segment loaded, and the module tester scored 100%. The release gate's one miss (Bleach) is the same on beta.2.",
-        "1.3.5-beta.2: Fixed a V9 app bug where the built-in Movy backup replaced X-Stream's own search and episode handlers. The backup is now fully isolated and uses the fixed Movy 0.1.0-beta.5 subtitle logic.",
-        "1.3.5-beta.2: Tested on the V9 app runtime: 15/15 sample videos loaded and 14/15 had working English subtitles. Some English subtitles come from a third-party service with a shared daily limit and can be missing late in the day (UTC)."
+        "1.3.5-beta.2: Fixed a V9 app bug where the built-in Movy backup replaced X-Stream's own search and episode handlers. The backup is now fully isolated and uses the fixed Movy 0.1.0-beta.5 subtitle logic."
       ]
     },
     {
