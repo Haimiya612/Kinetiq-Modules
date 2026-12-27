@@ -7,16 +7,16 @@
       "id": "anikoto",
       "language": "en",
       "manifest": {
-        "path": "connectors/anikoto/releases/8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7/connector.json",
-        "sha256": "8e8086d43d1a2e147f307da2deae6c758465344b0b3a6385a131f1f8081007e7",
-        "signature": "dx66VSbmn58FH902rlxVhnCfRHfNpMfs7TXy0kGYFHhZv5VLhOS+6rzgFS9+0hf31VNdK2iuBt2dYdzAaibJDQ=="
+        "path": "connectors/anikoto/releases/4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128/connector.json",
+        "sha256": "4dff5375813aeb649fbbc1da631c14a98c7dbf6b9ed88e38f7c693d8e7367128",
+        "signature": "9thk9eRGqlkdQRijz1e7fLomfvvzcPydTr1uFHZybiipMiFerTe1AR+27AXz+yuuAblaKnbvYAPOn9ww1jFvAA=="
       },
       "minimumAppVersion": "2.2.0",
       "name": "AniKoto",
-      "releaseNotes": "0.4.0 needs Aroki 2.2.0 or newer. More titles find their stream: the title is matched by the AniList number AniKoto publishes, then by name, year and format with safer handling of season numbers, series prefixes and year suffixes, then by exact name and year. A wrong season is never accepted. A name match never overrides a different AniList number. AniKoto's other two addresses are used automatically if the main one cannot be reached, and saved titles keep working. Search, episodes and Sub/Dub handling are unchanged. No new hosts.",
+      "releaseNotes": "0.4.1 still needs Aroki 2.2.0 or newer. It fixes episodes that said \"No playable Sub stream\" because the usual stream source had nothing for that show (for example Naruto), and new shows whose start year is listed differently on the two sites (for example Huowang, which premiered in December). When the usual source has no stream, AniKoto now tries a second stream server on the same service before giving up. There a show is matched by the AniList number AniKoto publishes plus the year, or by its name and year, or, only when AniKoto publishes no AniList number, by its exact name and the same planned episode count; a different AniList number is never overridden. Sub and Dub stay separate: Dub only plays a stream the service labels Dub, and a show without Dub still reports none. Measured on 27 December 2026: Naruto and Huowang now play in Sub, Naruto also in Dub, and 10 randomly picked AniKoto titles still play. AniKoto's own players were checked and cannot be used, because they hand out the video address only in encrypted form. Not verified: playback on a phone, the spoken language of each stream, and episodes other than the ones tested. Search, episodes and saved titles are unchanged. No new hosts.",
       "releaseTrack": "beta",
       "status": "active",
-      "version": "0.4.0"
+      "version": "0.4.1"
     },
     {
       "contentRating": "unknown",
@@ -43,16 +43,16 @@
       "id": "animegg",
       "language": "en",
       "manifest": {
-        "path": "connectors/animegg/connector.json",
-        "sha256": "fba5860444a3e3bf42f9712e515634a228a0975d1df9433421bcff9a578a6dee",
-        "signature": "0Xs0UAb5U3c392VSgbF526Vjcsg45EBwJVV5YRJh6DbzRrWV4lAq+iUR08/a5bHMHPBsl/gdzbwHuXPrxM5oAA=="
+        "path": "connectors/animegg/releases/aea6bd8c013aff22e31646621fde71705f02afc3422772a0054c449fe2beb489/connector.json",
+        "sha256": "aea6bd8c013aff22e31646621fde71705f02afc3422772a0054c449fe2beb489",
+        "signature": "+AlY7dQuPqlAPNgP9ajyL0tZYyYlsgkAGoncXBg40CXwGNIHiuvjwRYYjK8hxATIsWwgkPy2GHS42Kv8TNqvCA=="
       },
       "minimumAppVersion": "0.1.0",
       "name": "AnimeGG",
-      "releaseNotes": "Declares honest per-episode Sub and Dub availability so unavailable audio is disabled before playback.",
+      "releaseNotes": "Repair for AnimeGG (27 Dec 2026). Popular now reads AnimeGG's own Popular page, so cards show full names (the home page cut long names short, e.g. 'Boruto: Naruto Next...'). Episode lists skip episodes the site lists with no video, which used to fail with an error when opened. Episode numbers are now read from the part after 'episode' in the link, so shows with a year or season number in their name (for example Hunter x Hunter (2011), Pokemon (2019)) are numbered and ordered correctly. Sub and Dub stay separate and come only from the site's SUBBED and DUBBED labels; on AnimeGG's separate '(Dub)' show pages, only DUBBED videos are offered, because the SUBBED entries there were empty when checked. Dub is greyed out where the site has no dub. Measured with the Aroki engine on a 50-show sample and 10 random shows from the site's lists, Sub and Dub. Not verified: playback on a phone, and the spoken language of each video. The site was slow while testing (some pages took 20-35 seconds), so each request may now wait up to 30 seconds instead of 20.",
       "releaseTrack": "stable",
       "status": "active",
-      "version": "1.1.1"
+      "version": "1.1.2"
     },
     {
       "contentRating": "unknown",
@@ -115,16 +115,16 @@
       "id": "synthetiq-anime-testing",
       "language": "en",
       "manifest": {
-        "path": "connectors/synthetiq-anime-testing/releases/b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094/connector.json",
-        "sha256": "b193fab6528bd10f759fbe2169af99c3fc534480944330666eeb3a84f645c094",
-        "signature": "RLOWFMtKkNtkFE248PSpg849qUqmq4oS95FNm2XUkWo7U956DXM0YS3oF5fETaEntp1y0Th3FWQ/yPM8qGc3Dw=="
+        "path": "connectors/synthetiq-anime-testing/releases/9a77e3ec68e2e3a5e9dd4a2a95a3a369abefb90c83f64be0c570716a306c1397/connector.json",
+        "sha256": "9a77e3ec68e2e3a5e9dd4a2a95a3a369abefb90c83f64be0c570716a306c1397",
+        "signature": "qOxf/rSoCnBkXeHp1nL27Y+OvoavN4QWDboQ/ip2tFtlR9z0zQPUcZxANe9TXCMR2k4hu49lBdfUR6ska0UGBg=="
       },
       "minimumAppVersion": "2.1.36",
       "name": "Synthetiq Anime",
-      "releaseNotes": "0.1.5: some episodes returned their video and subtitle addresses with the address prefix written twice, so they did not play. The doubled prefix is now removed. No other change; checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.4 adds genres, year and status to Home, Browse and search cards so Find a niche can filter this source. Title identity, episode, Sub/Dub and playback routes are unchanged from 0.1.3. Measured on 15 Nov 2026 on a Mac test run: 49 of 50 sampled titles reached playable video. The Niche screen and spoken language were not checked on a device. Requires Aroki 2.1.36 or newer.",
+      "releaseNotes": "0.1.6: AniKage stopped listing its main video server for some older shows (Naruto was the confirmed case), so those episodes found no video. If the main server has nothing, the module now tries AniKage's second server (\"ken\"), which keeps Sub and Dub as separate videos. Shows that already played use the same route as before. Measured on 27 Dec 2026 with the engine tool on a Mac, not on a device; spoken language was not listened to. Previous notes: 0.1.5 removed a doubled address prefix. 0.1.4 added genres, year and status to cards. Requires Aroki 2.1.36 or newer.",
       "releaseTrack": "beta",
       "status": "active",
-      "version": "0.1.5"
+      "version": "0.1.6"
     },
     {
       "contentRating": "unknown",
@@ -259,23 +259,23 @@
       "id": "animeunity-it",
       "language": "it",
       "manifest": {
-        "path": "connectors/animeunity-it/releases/14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49/connector.json",
-        "sha256": "14dd19ae3732fe00ed3ba9384c0c0e085289fda7e8c648eadf9d20b3bd5cfb49",
-        "signature": "a2hvCHiL2g93oy9V3zCY9fbVwjQvoDOACQUbLRdRJNwOJT9vXgXW33QtV++JVI4ZwbLpsUxlDj/++xf/1InKBQ=="
+        "path": "connectors/animeunity-it/releases/b6882913c5e7cada4ecb8230a1368691a095406df7d6fc51707650e70d2628bd/connector.json",
+        "sha256": "b6882913c5e7cada4ecb8230a1368691a095406df7d6fc51707650e70d2628bd",
+        "signature": "5sCZFsg8AmwJdzFH8kteECAKt7oa6OiWmFC9YOq+sXWlbjJJ1gmDZsOovob/RSIshyesk5BsdJiiqQt71OQJAA=="
       },
       "minimumAppVersion": "2.1.36",
       "name": "AnimeUnity (ITA)",
-      "releaseNotes": "0.2.0: adds a Home and Browse catalogue from the site's own archive list (/api/archive, the same endpoint search already uses): Più visti, Aggiunti di recente, In corso, Meglio valutati and four genres (Azione, Commedia, Fantasy, Romantico), 30 titles per page. Lists show every show the site has, like search does; Sub or Dub is still chosen per episode. Search, details, episodes and streams are unchanged. The lists were checked on 22 Dec 2026 with the engine tool, not on a device. Previous notes: 0.1.2: AnimeUnity moved from animeunity.cx to animeunity.cv, so the module stopped working. It now uses the new address; nothing else about how shows, episodes or video are found has changed, and saved shows keep working because the site kept its show and episode numbers. AnimeUnity Italian anime catalogue. Sub plays the site's JPN version (Japanese audio, normally with Italian subtitles); Dub plays the site's ITA version (Italian audio). The audio version is picked from the site's own per-episode language list and checked again on the episode page, so a Dub request never returns the Japanese version and a Sub request never returns the Italian dub. Known limit: Dub reads only the first entry of that list, so an episode the site lists as JPN first and ITA second offers no Dub stream although the dub exists. Video is HLS from VixCloud. Checked 10 Dec 2026 with the 2.1.36 engine tool: Naruto played in Sub and Dub; a Japanese-only show offered no Dub and an Italian-only show offered no Sub, as intended; plus a 50-show anime sample. Search uses the site's own titles, so some names are not found. Genres are not shown. Device playback, subtitle presence and spoken language were not verified.",
+      "releaseNotes": "0.2.1: fixes Dub (Italian audio) on episodes where AnimeUnity lists the Japanese version first and the Italian one second; before, Dub read only the first entry and said no stream was available although the dub was there (e.g. Fire Force 2, Mushoku Tensei 2, Pokemon (2019), checked 27 Dec 2026). Both entries are now checked for Sub and Dub, and the language is still confirmed twice (the site's per-episode list and the episode page): Dub plays only the ITA version, Sub only the JPN version, and an episode with no Italian dub still offers no Dub. Search, lists, details and episodes are unchanged; saved shows keep working. Known limit: the site's search reads a '-' before a word as 'without this word', so a full title like 'Re:Zero -Starting Life in Another World- 2' can miss the show; 'Re:Zero' finds it. Checked with the 2.1.36 and 2.2.0 engine tools, not on a device; spoken language and subtitles were not checked by listening. Earlier: 0.2.0 added Home and Browse lists from the site's archive (Piu visti, Aggiunti di recente, In corso, Meglio valutati, four genres). 0.1.2 followed the move from animeunity.cx to animeunity.cv; show and episode numbers stayed the same. Sub is the site's JPN version (Japanese audio, usually Italian subtitles); Dub is the ITA version (Italian audio). Video is HLS from VixCloud. Genres are not shown.",
       "releaseTrack": "beta",
       "status": "active",
-      "version": "0.2.0"
+      "version": "0.2.1"
     }
   ],
   "enabled": true,
-  "generatedAt": 1797971161,
+  "generatedAt": 1798382267,
   "name": "AROKI Connectors",
   "publicKey": "BYKainAr2pxVfWxSSQJHG79Xl/mnkTuIl1ujEmR+1V4=",
   "repositoryID": "aroki-connectors",
   "schemaVersion": 1,
-  "signature": "rF+yxATkHTtbp8pnaeLknT+jKi4eaOLj0VSQ+to52OgcuVYlFhFo83Ww2vUyIhK6iD4qLedESQaZwjODbPPGDw=="
+  "signature": "qtY+chkN8IMwkXXIrKr4lsaaDtd5rYoo3UvFFMYNlTKMjNSg0y/+901Rmk1LDMvlXXxgQo2DYTovwIq0/Ul4Dg=="
 }
