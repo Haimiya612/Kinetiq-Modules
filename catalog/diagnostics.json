@@ -1074,5 +1074,9 @@
     }
   ],
   "checksumConflicts": [],
-  "staleUpstreams": []
+  "staleUpstreams": [
+    "aroki",
+    "synthetiq-manga",
+    "synthetiq-player-fr-testing"
+  ]
 }

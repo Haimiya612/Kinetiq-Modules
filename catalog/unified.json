@@ -33,21 +33,21 @@
       "repository": "kas021/Testing-Modules-1-2-3-4",
       "format": "synthetiq-player-testing-zip",
       "entries": 2,
-      "stale": false
+      "stale": true
     },
     {
       "key": "synthetiq-manga",
       "repository": "Synthetiq-HQ/synthetiq-manga-sources",
       "format": "synthetiq-manga-js",
       "entries": 135,
-      "stale": false
+      "stale": true
     },
     {
       "key": "aroki",
       "repository": "kas021/AROKI-Connectors",
       "format": "aroki-signed-json",
       "entries": 15,
-      "stale": false
+      "stale": true
     },
     {
       "key": "aroki-testing",
