@@ -3,8 +3,8 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 301,
-  "nativeZipCandidates": 47,
+  "entryCount": 302,
+  "nativeZipCandidates": 48,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "key": "synthetiq-player",
       "repository": "kas021/Synthetiq-Modules",
       "format": "synthetiq-player-zip",
-      "entries": 93,
+      "entries": 94,
       "stale": false
     },
     {
@@ -90,7 +90,7 @@
       "key": "synthetiq-player:synthetiq-anime-v1",
       "id": "synthetiq-anime-v1",
       "name": "Synthetiq Anime",
-      "version": "1.0.5-beta.12",
+      "version": "1.0.5-beta.13",
       "contentType": "video",
       "status": "unspecified",
       "releaseTrack": null,
@@ -100,9 +100,9 @@
       "manifestURL": null,
       "standaloneURL": null,
       "upstreamMinAppVersion": "9.0.112",
-      "upstreamSHA256": "4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb",
-      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.12/Synthetiq-Anime-1.0.5-beta.12.zip",
-      "releaseNotes": "1.0.5-beta.12: The backup video route is faster on phones.",
+      "upstreamSHA256": "d2fc8e810b442ccc5b354cfe090e4c02835f4f322112cec3c86bcf5f02aee64a",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.13/Synthetiq-Anime-1.0.5-beta.13.zip",
+      "releaseNotes": "1.0.5-beta.13: Episodes play again while the main video source is down. Adds a third video route, so an episode still plays when the backup source is busy.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -271,6 +271,27 @@
       "upstreamSHA256": "48c550e4961f3c142c67c415924cc6cf13eefc281870645d9707c1d62ce53125",
       "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-animeheaven-v2-1-v4.1.1-beta.1/AnimeHeaven-4.1.1-beta.1.zip",
       "releaseNotes": "4.1.1-beta.1: Live phone-test beta: ignore commented-out logo clips and select the active episode player.",
+      "installability": "candidate-zip",
+      "selectedForKinetiq": true,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
+      "key": "synthetiq-player:synthetiq-movies-v2",
+      "id": "synthetiq-movies-v2",
+      "name": "Synthetiq Movies",
+      "version": "2.0.0-beta.1",
+      "contentType": "video",
+      "status": "unspecified",
+      "releaseTrack": null,
+      "format": "synthetiq-player-zip",
+      "upstream": "kas021/Synthetiq-Modules",
+      "upstreamIndex": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/repository.json",
+      "manifestURL": null,
+      "standaloneURL": null,
+      "upstreamMinAppVersion": "9.0.112",
+      "upstreamSHA256": "64753ee5446f60842c11a57b9b38c279f19a9d17027ceebf74b246437e3ebf2b",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-movies-v2-v2.0.0-beta.1/Synthetiq-Movies-2.0.0-beta.1.zip",
+      "releaseNotes": "2.0.0-beta.1: New. One module that asks every film and series source at the same time and plays the best working copy, so small and older shows that one source is missing still play. Keeps working when the main source is busy. Test: 12 of 12 small series and 24 of 24 films and series played on a Mac in the phone and TV engines. Not yet tested on a real phone or TV.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -6387,5 +6408,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "a0b39de76d500e84097e6de41c89d1d9a6426b2058aa31d375db127885438544"
+  "sourceSnapshotSHA256": "460d204b304a7c4f1aced60668c7d296e880ad48c3ff1d5e37e9932a2e8d4069"
 }

@@ -511,8 +511,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:synthetiq-anime-v1",
-          "version": "1.0.5-beta.12",
-          "sha256": "4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb",
+          "version": "1.0.5-beta.13",
+          "sha256": "d2fc8e810b442ccc5b354cfe090e4c02835f4f322112cec3c86bcf5f02aee64a",
           "identityMatches": true
         },
         {
@@ -1040,6 +1040,11 @@
     {
       "moduleId": "synthetiq-anime-v1",
       "selected": "synthetiq-player:synthetiq-anime-v1",
+      "reason": "Highest eligible version in latest channel"
+    },
+    {
+      "moduleId": "synthetiq-movies-v2",
+      "selected": "synthetiq-player:synthetiq-movies-v2",
       "reason": "Highest eligible version in latest channel"
     },
     {

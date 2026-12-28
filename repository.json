@@ -286,6 +286,30 @@
       ]
     },
     {
+      "moduleId": "aniworld-connection-probe-v1",
+      "moduleFamilyId": "kinetiq_aniworld_connection_probe_v1",
+      "moduleIdentity": "KT-VID-900050-ANIWORLDPROBE",
+      "moduleIdentityNumber": 900050,
+      "contentType": "video",
+      "version": "0.7.0",
+      "packageUrl": "https://raw.githubusercontent.com/Haimiya612/Kinetiq-Modules/main/modules/AniWorld-Testing-0.7.0.zip",
+      "sha256": "67c2cbb2fb0efe3a5b26b544434bc816f01741528fbc62007b1078499e17f5ed",
+      "presentation": {
+        "category": "Anime metadata",
+        "purpose": "Independent V2 catalogue and episode metadata, artwork cache and faster browsing. No playback.",
+        "language": "German",
+        "recommended": false
+      },
+      "changelog": [
+        "0.7.0: Nonblocking catalogue pagination, 10-minute catalogue and 30-minute artwork-reference caches, observed portrait srcset selection, one optional unique-search artwork lookup, safe first-season episode number compatibility for supplemental thumbnails, dedicated episode still detection when supplied. Stable IDs retained. Metadata only; no playback.",
+        "0.6.0: V2 catalogue aliases, bounded selected-title artwork recovery, full public synopsis, explicitly labelled season and episode metadata, cached title details, non-playable episode IDs. No watch routes, stream resolution or verification bypass.",
+        "0.5.0: Read-only V2 catalogue and Home cards, local title search with alias matching, pagination, metadata details, artwork references, bounded caching, explicit access-denial and rate-limit handling. No episode or video access.",
+        "0.4.0: Eight synthetic runtime behavior checks and aggregate JSON-LD shape profiling; no additional provider requests or playback.",
+        "0.3.0: Aggregate HTML/metadata structure profiling, form method counts, bounded JSON-LD validation and runtime capability diagnostics. Read-only; no playback.",
+        "0.2.0: Separate Home, catalogue and search-page structure diagnostics; bounded requests and early stop on blocked or failed responses."
+      ]
+    },
+    {
       "moduleId": "aniworld-v1",
       "moduleFamilyId": "aniworld_v1",
       "moduleIdentity": "SP-VID-050-ANIWORLD",
@@ -957,9 +981,9 @@
       "moduleIdentity": "SP-VID-074-SYNTHETIQ-ANIME",
       "moduleIdentityNumber": 74,
       "contentType": "video",
-      "version": "1.0.5-beta.12",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.12/Synthetiq-Anime-1.0.5-beta.12.zip",
-      "sha256": "4541ea5386b76f14635aef99d87104d81ffe74425eaa0246b7b1c1958a37eebb",
+      "version": "1.0.5-beta.13",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-v1-v1.0.5-beta.13/Synthetiq-Anime-1.0.5-beta.13.zip",
+      "sha256": "d2fc8e810b442ccc5b354cfe090e4c02835f4f322112cec3c86bcf5f02aee64a",
       "presentation": {
         "category": "Anime",
         "purpose": "English Anime",
@@ -973,12 +997,33 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.0.5-beta.13: Episodes play again while the main video source is down. Adds a third video route, so an episode still plays when the backup source is busy.",
         "1.0.5-beta.12: The backup video route is faster on phones.",
         "1.0.5-beta.11: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan) and waits 60 s before retrying AniList after a 429. Playback unchanged. Tester 100%; app runtime pass.",
         "1.0.5-beta.10: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri) first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.5-beta.9: Adds AniGo import metadata (an anigo block in module.json). Playback now changes for Synthetiq Player too: a validated AniKage backup route is used as soon as it is ready instead of waiting out a stalled Vidhawk request (up to about 6 s), a Vidhawk route that answers first still wins, and an episode with no source fails fast instead of waiting out the fallback. Search, catalogue and subtitles are unchanged. Owner-requested live-test release with limited testing.",
-        "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending.",
-        "1.0.5-beta.4: Quality labels now report the real verified resolution. A single-height stream shows its actual height (e.g. 720p) instead of a bare \"Auto\", and the duplicate quality rows are gone. Fixes the report that the quality menu had no real options. Streaming and subtitle handling unchanged; captions appear only when the source actually serves a subtitle track.\n"
+        "1.0.5-beta.8: Updates provider response and token handling, with exact-title, episode and advertised audio checks on rescue routes. Restores provider-supplied English subtitle tokens and excludes thumbnail/storyboard tracks. Owner-requested live phone test; not full public-app certification. Source availability varies and physical acceptance is pending."
+      ]
+    },
+    {
+      "moduleId": "synthetiq-movies-v2",
+      "moduleFamilyId": "synthetiq_movies_v2",
+      "moduleIdentity": "SP-VID-103-SYNTHETIQ-MOVIES",
+      "moduleIdentityNumber": 103,
+      "contentType": "video",
+      "version": "2.0.0-beta.1",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-movies-v2-v2.0.0-beta.1/Synthetiq-Movies-2.0.0-beta.1.zip",
+      "sha256": "64753ee5446f60842c11a57b9b38c279f19a9d17027ceebf74b246437e3ebf2b",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "Movies & TV, all sources",
+        "language": "Original audio; subtitles",
+        "iconUrl": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/assets/module-icons/synthetiq-movies.png?v=20260818-1",
+        "recommended": true
+      },
+      "publishedAtMs": 1784986932868,
+      "changelog": [
+        "2.0.0-beta.1: New. One module that asks every film and series source at the same time and plays the best working copy, so small and older shows that one source is missing still play. Keeps working when the main source is busy. Test: 12 of 12 small series and 24 of 24 films and series played on a Mac in the phone and TV engines. Not yet tested on a real phone or TV."
       ]
     },
     {
