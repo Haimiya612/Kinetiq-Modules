@@ -3,8 +3,8 @@
   "repositoryId": "kinetiq-custom-modules",
   "name": "Kinetiq Unified Catalogue",
   "sourceCount": 8,
-  "entryCount": 302,
-  "nativeZipCandidates": 48,
+  "entryCount": 303,
+  "nativeZipCandidates": 49,
   "warning": "Candidates are not certified for playback. Retained references may be stale.",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "key": "synthetiq-player",
       "repository": "kas021/Synthetiq-Modules",
       "format": "synthetiq-player-zip",
-      "entries": 94,
+      "entries": 95,
       "stale": false
     },
     {
@@ -502,6 +502,27 @@
       "upstreamSHA256": "1c0e687303dc6327257456984f3d053bdbc29de9edb8ab2d5a55cede4070b4fb",
       "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-megakino-v1-v1.1.6-beta.6/MegaKino-1.1.6-beta.6.zip",
       "releaseNotes": "1.1.6-beta.6: Fixes films playing without sound. The fixed 1080p, 720p and 480p choices were picture only, so only Auto is offered when sound is separate. Search now puts the closest title first.",
+      "installability": "candidate-zip",
+      "selectedForKinetiq": true,
+      "limitations": "Catalogue metadata is not runtime or playback certification."
+    },
+    {
+      "key": "synthetiq-player:moflix-v1",
+      "id": "moflix-v1",
+      "name": "Moflix (Deutsch)",
+      "version": "0.1.0-beta.1",
+      "contentType": "video",
+      "status": "unspecified",
+      "releaseTrack": null,
+      "format": "synthetiq-player-zip",
+      "upstream": "kas021/Synthetiq-Modules",
+      "upstreamIndex": "https://raw.githubusercontent.com/kas021/Synthetiq-Modules/main/repository.json",
+      "manifestURL": null,
+      "standaloneURL": null,
+      "upstreamMinAppVersion": "9.0.112",
+      "upstreamSHA256": "d2036bf5bc37082e6b1ca59eb90261e3c1ff89a7e86770d14b5e8e896152b8b2",
+      "packageURL": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-moflix-v1-v0.1.0-beta.1/Moflix-0.1.0-beta.1.zip",
+      "releaseNotes": "0.1.0-beta.1: New. German-dubbed films and series. Plays from four free hosts and offers each working one as a server. Test: 20 of 35 random titles played (new and popular titles nearly always; older ones often have deleted files on the site itself). Played in the phone and TV engines on a Mac. Not yet tested on a real phone or TV.",
       "installability": "candidate-zip",
       "selectedForKinetiq": true,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -6408,5 +6429,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "5b07d76bf821595f531b88deb92c49cc8134d5c25b8af2b89819d2cd72677fc6"
+  "sourceSnapshotSHA256": "3b954909883928018fc5f447acbacca0c67d82c401911055eaf22d6aad8d826a"
 }

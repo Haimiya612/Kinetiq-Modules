@@ -968,6 +968,11 @@
       "reason": "Highest eligible version in latest channel"
     },
     {
+      "moduleId": "moflix-v1",
+      "selected": "synthetiq-player:moflix-v1",
+      "reason": "Highest eligible version in latest channel"
+    },
+    {
       "moduleId": "moviedb-wiki-v1",
       "selected": "retained:moviedb-wiki-v1",
       "reason": "Retained previous package: Prevented version downgrade"

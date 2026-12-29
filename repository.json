@@ -634,6 +634,26 @@
       ]
     },
     {
+      "moduleId": "moflix-v1",
+      "moduleFamilyId": "moflix_v1",
+      "moduleIdentity": "SP-VID-104-MOFLIX",
+      "moduleIdentityNumber": 104,
+      "contentType": "video",
+      "version": "0.1.0-beta.1",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-moflix-v1-v0.1.0-beta.1/Moflix-0.1.0-beta.1.zip",
+      "sha256": "d2036bf5bc37082e6b1ca59eb90261e3c1ff89a7e86770d14b5e8e896152b8b2",
+      "presentation": {
+        "category": "Movies & TV",
+        "purpose": "German Movies & Series",
+        "language": "German",
+        "recommended": false
+      },
+      "publishedAtMs": 1784986932868,
+      "changelog": [
+        "0.1.0-beta.1: New. German-dubbed films and series. Plays from four free hosts and offers each working one as a server. Test: 20 of 35 random titles played (new and popular titles nearly always; older ones often have deleted files on the site itself). Played in the phone and TV engines on a Mac. Not yet tested on a real phone or TV."
+      ]
+    },
+    {
       "moduleId": "moviedb-wiki-v1",
       "moduleFamilyId": "moviedb_wiki_v1",
       "moduleIdentity": "SP-VID-083-MOVIEDB",
