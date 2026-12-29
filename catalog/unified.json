@@ -6075,19 +6075,19 @@
       "key": "aroki:aniworld-expansion",
       "id": "aniworld-expansion",
       "name": "AniWorld",
-      "version": "0.3.3",
+      "version": "0.3.4",
       "contentType": "video",
       "status": "active",
       "releaseTrack": "beta",
       "format": "aroki-signed-json",
       "upstream": "kas021/AROKI-Connectors",
       "upstreamIndex": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/main/index.json",
-      "manifestURL": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/main/connectors/aniworld-expansion/releases/28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572/connector.json",
+      "manifestURL": "https://raw.githubusercontent.com/kas021/AROKI-Connectors/main/connectors/aniworld-expansion/releases/bb345ce61329dcad0ad6849b5d17ec066721bebd010d469a34eb9c34a0e12a66/connector.json",
       "standaloneURL": null,
       "upstreamMinAppVersion": "2.0.36",
-      "upstreamSHA256": "28d3270796999525e95a4065fcd16d81de27a062e659222bbfb0be8cb161a572",
+      "upstreamSHA256": "bb345ce61329dcad0ad6849b5d17ec066721bebd010d469a34eb9c34a0e12a66",
       "packageURL": null,
-      "releaseNotes": "AniWorld redesigned its website and moved its search, title and episode pages, so search had stopped working. This update follows the new pages. Your saved shows and episodes keep working because AniWorld kept the same show names in its links. Search now lists only shows, not forum threads. Playback still uses the Vidmoly player only: German subtitles first, English subtitles as a backup. German Dub is not included. Episodes that AniWorld offers only on other players will not play. Tested on 10 Dec 2026 with 20 well-known shows: 19 were found and 10 of those played. Very long shows such as One Piece may not load their episode list. We did not check visible captions, the spoken language, offline downloads or playback on a real device.",
+      "releaseNotes": "New: German Dub. AniWorld lists German Dub, German Sub and English Sub as separate players on each episode. The new Dub option plays only AniWorld's German Dub (Deutsch · Synchron) on the Vidmoly player. Dub never plays a Sub video and Sub never plays a Dub video: if the German Dub player is missing, the episode does not play in Dub. Dub is offered for shows whose AniWorld page lists German Dub and that have at most 7 season tabs (Filme counts as one). Longer shows such as Bleach, Dragon Ball Z, My Hero Academia, Naruto Shippuden and One Piece get no Dub option yet, because loading both lists would go over the app's size limit for episode lists. On a show with Dub, every episode shows the Dub option, even where AniWorld has no German Dub on Vidmoly for that episode; those episodes will not play in Dub. Episode lists for shows with Dub take about twice as many page loads. Your saved shows and progress keep working. Tested on 28 Dec 2026 with 30 shows (first and middle episode): Dub played in 34 of 46 episodes where AniWorld has German Dub, and in all 34 where the app offered Dub and AniWorld had it on Vidmoly, always from the German Dub player. Sub played in 15 of 58, the same as be",
       "installability": "metadata-only",
       "selectedForKinetiq": false,
       "limitations": "Catalogue metadata is not runtime or playback certification."
@@ -6408,5 +6408,5 @@
       "limitations": "Previous package reference retained; upstream availability must be reviewed."
     }
   ],
-  "sourceSnapshotSHA256": "460d204b304a7c4f1aced60668c7d296e880ad48c3ff1d5e37e9932a2e8d4069"
+  "sourceSnapshotSHA256": "5b07d76bf821595f531b88deb92c49cc8134d5c25b8af2b89819d2cd72677fc6"
 }
