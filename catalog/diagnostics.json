@@ -272,24 +272,6 @@
       ]
     },
     {
-      "moduleId": "justanime-v1",
-      "selected": "synthetiq-player:justanime-v1",
-      "alternatives": [
-        {
-          "key": "synthetiq-player:justanime-v1",
-          "version": "1.0.2",
-          "sha256": "89e60683ea360e9fa4f3df8430f59d88eb008d5ad25e8529e20a04163745505c",
-          "identityMatches": true
-        },
-        {
-          "key": "synthetiq-player-testing:justanime-v1",
-          "version": "1.0.1",
-          "sha256": "4b47437fd7fa51f1a2f329ed2e6d6396c09cddd855ef0cd083b74b9ab30f890c",
-          "identityMatches": true
-        }
-      ]
-    },
-    {
       "moduleId": "kartoons-v1",
       "selected": "synthetiq-player:kartoons-v1",
       "alternatives": [
@@ -493,8 +475,8 @@
       "alternatives": [
         {
           "key": "synthetiq-player:synthetiq-anime-direct",
-          "version": "1.0.3-beta.15",
-          "sha256": "610a8080412992e659b61950883da126ea2fc632dff5b46a4c930e98ee54064a",
+          "version": "1.0.3-beta.16",
+          "sha256": "10a9bdd9a2a69744110e4e22c915826fe83c41cced4680cec54ab74336f3e56e",
           "identityMatches": true
         },
         {
@@ -944,8 +926,8 @@
     },
     {
       "moduleId": "justanime-v1",
-      "selected": "synthetiq-player:justanime-v1",
-      "reason": "Highest eligible version in latest channel"
+      "selected": "retained:justanime-v1",
+      "reason": "Retained previous package: Prevented version downgrade"
     },
     {
       "moduleId": "kartoons-v1",

@@ -971,9 +971,9 @@
       "moduleIdentity": "SP-VID-077-ANIME-DIRECT",
       "moduleIdentityNumber": 77,
       "contentType": "video",
-      "version": "1.0.3-beta.15",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.15/Synthetiq-Flux-1.0.3-beta.15.zip",
-      "sha256": "610a8080412992e659b61950883da126ea2fc632dff5b46a4c930e98ee54064a",
+      "version": "1.0.3-beta.16",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-anime-direct-v1.0.3-beta.16/Synthetiq-Flux-1.0.3-beta.16.zip",
+      "sha256": "10a9bdd9a2a69744110e4e22c915826fe83c41cced4680cec54ab74336f3e56e",
       "presentation": {
         "category": "Anime",
         "purpose": "Synthetiq Flux Anime",
@@ -987,12 +987,12 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "1.0.3-beta.16: Episodes play again while the main video source is down. Adds a third video route, so sub and dub still play when the backup source is busy.",
         "1.0.3-beta.15: Search, home and episode counts keep working when AniList is rate-limited or down. The module falls back to Kitsu (then Jikan). Playback unchanged. Tested with AniList forced off: search, home, feeds, details, episodes and 5/5 streams OK; tester 100%; app runtime pass.",
         "1.0.3-beta.14: Fixes a Sub caption track going missing when a source lists a signs-only track before the full dialogue one. Flux treated \"English - Signs & Songs\" and \"English\" as the same track and kept only the first; each track is now kept under its own caption file with its full source label, so AniGo can choose between them. Nothing else changes: search ranking, playback, Dub and the catalogue behave exactly as in beta.13. Limited testing.",
         "1.0.3-beta.13: Fixes search ranking. AniList treats every alternative title as equal, so searching \"Demon Slayer\" put an unrelated title (Onigiri, whose alternative title is \"Demon Slayer\") first. Results are now re-ranked so main English/romaji titles beat alternative titles, with popularity as a tie-breaker. AniList answers are also remembered for 10 minutes so repeat views spend less of AniList's 30-per-minute allowance. Playback is unchanged.",
         "1.0.3-beta.12: Fixes missing English subtitles on Sub episodes served by the AniKage backup route. The backup names its caption files by a bare proxy token rather than a URL, and Flux dropped them, so AniGo refused those Sub clips; Flux now reads them as og.bakayaro.live caption URLs, the same rule Synthetiq Anime uses. Nothing else changes: Dub, the direct route, search and catalogue behave exactly as in beta.11. Owner-requested live-test release with limited testing.",
-        "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing.",
-        "1.0.3-beta.10: Prefers a validated Koto route and improves video-variant selection while preserving external HLS renditions. Owner-requested live-test release with limited testing; Wave fallback, captions and device acceptance remain unverified."
+        "1.0.3-beta.11: Adds AniGo import metadata (an anigo block in module.json). A validated AniKage backup route is now used as soon as it is ready instead of waiting 2.5 s behind a stalled direct route; a direct route that answers first still wins. A backup search that finds no title or slug now ends at once, so an episode with no source fails fast instead of waiting out the fallback. Search, catalogue, subtitles and language isolation are unchanged. Owner-requested live-test release with limited testing."
       ]
     },
     {
@@ -1031,9 +1031,9 @@
       "moduleIdentity": "SP-VID-103-SYNTHETIQ-MOVIES",
       "moduleIdentityNumber": 103,
       "contentType": "video",
-      "version": "2.0.0-beta.1",
-      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-movies-v2-v2.0.0-beta.1/Synthetiq-Movies-2.0.0-beta.1.zip",
-      "sha256": "64753ee5446f60842c11a57b9b38c279f19a9d17027ceebf74b246437e3ebf2b",
+      "version": "2.1.0-beta.1",
+      "packageUrl": "https://github.com/kas021/Synthetiq-Modules/releases/download/module-synthetiq-movies-v2-v2.1.0-beta.1/Synthetiq-Movies-2.1.0-beta.1.zip",
+      "sha256": "175c17856f53d0635a4864d5ceda6cf87408280fad5357270d8c802a27cfe8e3",
       "presentation": {
         "category": "Movies & TV",
         "purpose": "Movies & TV, all sources",
@@ -1043,6 +1043,7 @@
       },
       "publishedAtMs": 1784986932868,
       "changelog": [
+        "2.1.0-beta.1: Fewer random failures: a stalled server no longer holds the others back, servers that failed are asked again, and a slow-starting video is kept instead of dropped. A title no source has now gives up in about half the time.",
         "2.0.0-beta.1: New. One module that asks every film and series source at the same time and plays the best working copy, so small and older shows that one source is missing still play. Keeps working when the main source is busy. Test: 12 of 12 small series and 24 of 24 films and series played on a Mac in the phone and TV engines. Not yet tested on a real phone or TV."
       ]
     },
